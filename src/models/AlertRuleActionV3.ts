@@ -36,7 +36,7 @@ import {
 } from './AlertRuleCreateIncidentActionV3.js';
 
 /**
- * One action a branch takes. Set type, and the object of the same name with the action's parameters. An investigate action has no parameters.
+ * One action a branch takes. Set type, and the object of the same name with the action's parameters.
  * @export
  * @interface AlertRuleActionV3
  */
@@ -76,7 +76,6 @@ export const AlertRuleActionV3TypeEnum = {
     PostSlack: 'post_slack',
     PostMicrosoftTeams: 'post_microsoft_teams',
     CreateIncident: 'create_incident',
-    Investigate: 'investigate',
 } as const;
 export type AlertRuleActionV3TypeEnum = typeof AlertRuleActionV3TypeEnum[keyof typeof AlertRuleActionV3TypeEnum];
 

@@ -4251,7 +4251,6 @@ const AlertRouteWhenAlertJoinsGroupV3ModeEnum.OnPriorityIncrease = "on_priority_
 const AlertRuleActionV3TypeEnum
 const AlertRuleActionV3TypeEnum.CreateIncident = "create_incident"
 const AlertRuleActionV3TypeEnum.Escalate = "escalate"
-const AlertRuleActionV3TypeEnum.Investigate = "investigate"
 const AlertRuleActionV3TypeEnum.PostMicrosoftTeams = "post_microsoft_teams"
 const AlertRuleActionV3TypeEnum.PostSlack = "post_slack"
 const AlertRuleEscalateActionV3ModeEnum
