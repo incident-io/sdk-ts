@@ -704,6 +704,7 @@ src/models/AuditLogsRbacRoleUpdatedV1.ts
 src/models/AuditLogsRbacRoleUpdatedV2.ts
 src/models/AuditLogsReliabilityReviewRepositoryUpdatedV1.ts
 src/models/AuditLogsReliabilityReviewRepositoryUpdatedV2.ts
+src/models/AuditLogsReliabilityReviewRepositoryUpdatedV3.ts
 src/models/AuditLogsReliabilityReviewRuleCreatedV1.ts
 src/models/AuditLogsReliabilityReviewRuleDeletedV1.ts
 src/models/AuditLogsReliabilityReviewRuleUpdatedV1.ts

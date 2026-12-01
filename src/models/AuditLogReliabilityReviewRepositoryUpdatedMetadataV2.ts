@@ -20,6 +20,34 @@ import { mapValues } from '../runtime.js';
  */
 export interface AuditLogReliabilityReviewRepositoryUpdatedMetadataV2 {
     /**
+     * Which pushes to the repository's pull requests are reviewed after the change (organisation_default, every_push, once_per_pull_request)
+     */
+    after_automatic_reviews?: string;
+    /**
+     * Whether the repository's draft pull requests are reviewed after the change (organisation_default, review, skip)
+     */
+    after_draft_reviews?: string;
+    /**
+     * Whether a review of the repository's pull request that finds no issues posts a comment after the change (organisation_default, post, skip)
+     */
+    after_no_issue_reviews?: string;
+    /**
+     * Which pushes to the repository's pull requests were reviewed before the change (organisation_default, every_push, once_per_pull_request)
+     */
+    before_automatic_reviews?: string;
+    /**
+     * Whether the repository's draft pull requests were reviewed before the change (organisation_default, review, skip)
+     */
+    before_draft_reviews?: string;
+    /**
+     * Whether a review of the repository's pull request that found no issues posted a comment before the change (organisation_default, post, skip)
+     */
+    before_no_issue_reviews?: string;
+    /**
+     * Which of the repository's review settings the update changed, comma separated (automatic_reviews, draft_reviews, no_issue_reviews). Absent when reviews were turned on or off
+     */
+    changed?: string;
+    /**
      * Whether pull requests to the repository are reviewed after the change (enabled, disabled)
      */
     reviews: string;
@@ -43,6 +71,13 @@ export function AuditLogReliabilityReviewRepositoryUpdatedMetadataV2FromJSONType
     }
     return {
         
+        'after_automatic_reviews': json['after_automatic_reviews'] == null ? undefined : json['after_automatic_reviews'],
+        'after_draft_reviews': json['after_draft_reviews'] == null ? undefined : json['after_draft_reviews'],
+        'after_no_issue_reviews': json['after_no_issue_reviews'] == null ? undefined : json['after_no_issue_reviews'],
+        'before_automatic_reviews': json['before_automatic_reviews'] == null ? undefined : json['before_automatic_reviews'],
+        'before_draft_reviews': json['before_draft_reviews'] == null ? undefined : json['before_draft_reviews'],
+        'before_no_issue_reviews': json['before_no_issue_reviews'] == null ? undefined : json['before_no_issue_reviews'],
+        'changed': json['changed'] == null ? undefined : json['changed'],
         'reviews': json['reviews'],
     };
 }
@@ -58,6 +93,13 @@ export function AuditLogReliabilityReviewRepositoryUpdatedMetadataV2ToJSONTyped(
 
     return {
         
+        'after_automatic_reviews': value['after_automatic_reviews'],
+        'after_draft_reviews': value['after_draft_reviews'],
+        'after_no_issue_reviews': value['after_no_issue_reviews'],
+        'before_automatic_reviews': value['before_automatic_reviews'],
+        'before_draft_reviews': value['before_draft_reviews'],
+        'before_no_issue_reviews': value['before_no_issue_reviews'],
+        'changed': value['changed'],
         'reviews': value['reviews'],
     };
 }

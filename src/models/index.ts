@@ -632,6 +632,7 @@ export * from './AuditLogsRbacRoleUpdatedV1.js';
 export * from './AuditLogsRbacRoleUpdatedV2.js';
 export * from './AuditLogsReliabilityReviewRepositoryUpdatedV1.js';
 export * from './AuditLogsReliabilityReviewRepositoryUpdatedV2.js';
+export * from './AuditLogsReliabilityReviewRepositoryUpdatedV3.js';
 export * from './AuditLogsReliabilityReviewRuleCreatedV1.js';
 export * from './AuditLogsReliabilityReviewRuleDeletedV1.js';
 export * from './AuditLogsReliabilityReviewRuleUpdatedV1.js';
