@@ -279,7 +279,7 @@ export class CatalogV3Api extends runtime.BaseAPI {
     }
 
     /**
-     * Archive up to 250 entries of one catalog type in a single request. This has the same effect as deleting each entry individually. This operation is atomic: if the request fails, no entries are archived.  Entries that don\'t exist, are already archived, or belong to a different catalog type are skipped and don\'t fail the request. If any of the entries set attributes that you don\'t have permission to clear, the request fails with a 403 that lists those entries, and no entries are archived.
+     * Archive up to 250 entries of one catalog type in a single request. This has the same effect as deleting each entry individually. This operation is atomic: if the request fails, no entries are archived.  Entries that don\'t exist, are already archived, or belong to a different catalog type are skipped and don\'t fail the request. If any of the entries set attributes that you don\'t have permission to clear, the request fails with a 403 that lists those entries, and no entries are archived. If alert rules depend on any of the entries, the request fails with a 422 that lists those rules, and no entries are archived.
      * BulkArchiveEntries Catalog V3
      */
     async catalogV3BulkArchiveEntriesRaw(requestParameters: CatalogV3BulkArchiveEntriesRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<void>> {
@@ -290,7 +290,7 @@ export class CatalogV3Api extends runtime.BaseAPI {
     }
 
     /**
-     * Archive up to 250 entries of one catalog type in a single request. This has the same effect as deleting each entry individually. This operation is atomic: if the request fails, no entries are archived.  Entries that don\'t exist, are already archived, or belong to a different catalog type are skipped and don\'t fail the request. If any of the entries set attributes that you don\'t have permission to clear, the request fails with a 403 that lists those entries, and no entries are archived.
+     * Archive up to 250 entries of one catalog type in a single request. This has the same effect as deleting each entry individually. This operation is atomic: if the request fails, no entries are archived.  Entries that don\'t exist, are already archived, or belong to a different catalog type are skipped and don\'t fail the request. If any of the entries set attributes that you don\'t have permission to clear, the request fails with a 403 that lists those entries, and no entries are archived. If alert rules depend on any of the entries, the request fails with a 422 that lists those rules, and no entries are archived.
      * BulkArchiveEntries Catalog V3
      */
     async catalogV3BulkArchiveEntries(requestParameters: CatalogV3BulkArchiveEntriesRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<void> {
@@ -503,7 +503,7 @@ export class CatalogV3Api extends runtime.BaseAPI {
     }
 
     /**
-     * Archives a catalog entry.
+     * Archives a catalog entry. If alert rules depend on the entry, the request fails with a 422 that lists those rules.
      * DestroyEntry Catalog V3
      */
     async catalogV3DestroyEntryRaw(requestParameters: CatalogV3DestroyEntryRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<void>> {
@@ -514,7 +514,7 @@ export class CatalogV3Api extends runtime.BaseAPI {
     }
 
     /**
-     * Archives a catalog entry.
+     * Archives a catalog entry. If alert rules depend on the entry, the request fails with a 422 that lists those rules.
      * DestroyEntry Catalog V3
      */
     async catalogV3DestroyEntry(requestParameters: CatalogV3DestroyEntryRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<void> {

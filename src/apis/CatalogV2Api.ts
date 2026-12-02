@@ -364,7 +364,7 @@ export class CatalogV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Archives a catalog entry.
+     * Archives a catalog entry. If alert rules depend on the entry, the request fails with a 422 that lists those rules.
      * DestroyEntry Catalog V2
      * @deprecated
      */
@@ -376,7 +376,7 @@ export class CatalogV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Archives a catalog entry.
+     * Archives a catalog entry. If alert rules depend on the entry, the request fails with a 422 that lists those rules.
      * DestroyEntry Catalog V2
      * @deprecated
      */
