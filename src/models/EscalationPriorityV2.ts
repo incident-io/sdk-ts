@@ -14,13 +14,13 @@
 
 import { mapValues } from '../runtime.js';
 /**
- * The priority associated with this escalation.
+ * The escalation urgency this escalation pages with. This used to be the alert priority.
  * @export
  * @interface EscalationPriorityV2
  */
 export interface EscalationPriorityV2 {
     /**
-     * The human readable label for this priority
+     * The name of the escalation urgency this escalation pages with
      */
     name: string;
 }

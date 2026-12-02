@@ -90,6 +90,7 @@ export const APIKeysCreatePayloadV1RoleNamesEnum = {
     TelemetryDataSourceUpdate: 'telemetry_data_source_update',
     PoliciesViewer: 'policies_viewer',
     PolicyFindingsManage: 'policy_findings_manage',
+    PrivatePoliciesEditor: 'private_policies_editor',
     PayReportsViewer: 'pay_reports_viewer',
     PayReportsEditor: 'pay_reports_editor',
     PayConfigsViewer: 'pay_configs_viewer',
