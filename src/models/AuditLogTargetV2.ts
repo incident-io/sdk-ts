@@ -44,6 +44,8 @@ export const AuditLogTargetV2TypeEnum = {
     Alert: 'alert',
     AlertChatMessageTemplate: 'alert_chat_message_template',
     AlertRoute: 'alert_route',
+    AlertRule: 'alert_rule',
+    AlertGroupingPreference: 'alert_grouping_preference',
     AlertSchema: 'alert_schema',
     AlertSource: 'alert_source',
     AlertPriority: 'alert_priority',

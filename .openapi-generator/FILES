@@ -392,6 +392,9 @@ src/models/AuditLogsAlertChatMessageTemplateDeletedV1.ts
 src/models/AuditLogsAlertChatMessageTemplateDeletedV2.ts
 src/models/AuditLogsAlertChatMessageTemplateUpdatedV1.ts
 src/models/AuditLogsAlertChatMessageTemplateUpdatedV2.ts
+src/models/AuditLogsAlertGroupingPreferenceCreatedV1.ts
+src/models/AuditLogsAlertGroupingPreferenceDeletedV1.ts
+src/models/AuditLogsAlertGroupingPreferenceUpdatedV1.ts
 src/models/AuditLogsAlertPriorityCreatedV1.ts
 src/models/AuditLogsAlertPriorityCreatedV2.ts
 src/models/AuditLogsAlertPriorityDeletedV1.ts
@@ -406,6 +409,9 @@ src/models/AuditLogsAlertRouteDeletedV1.ts
 src/models/AuditLogsAlertRouteDeletedV2.ts
 src/models/AuditLogsAlertRouteUpdatedV1.ts
 src/models/AuditLogsAlertRouteUpdatedV2.ts
+src/models/AuditLogsAlertRuleCreatedV1.ts
+src/models/AuditLogsAlertRuleDeletedV1.ts
+src/models/AuditLogsAlertRuleUpdatedV1.ts
 src/models/AuditLogsAlertSchemaUpdatedV1.ts
 src/models/AuditLogsAlertSchemaUpdatedV2.ts
 src/models/AuditLogsAlertScrubbedV1.ts

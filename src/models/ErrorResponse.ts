@@ -75,6 +75,7 @@ export const ErrorResponseTypeEnum = {
     InvalidRequestError: 'invalid_request_error',
     AuthenticationError: 'authentication_error',
     ResourceForbidden: 'resource_forbidden',
+    PaymentRequired: 'payment_required',
     NotFound: 'not_found',
     NotAcceptable: 'not_acceptable',
     MethodNotAllowed: 'method_not_allowed',
