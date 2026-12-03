@@ -105,6 +105,7 @@ export const IdentityV1RolesEnum = {
     UserSessionsRevoke: 'user_sessions_revoke',
     UsersViewer: 'users_viewer',
     AccessControlManage: 'access_control_manage',
+    AuditLogsViewer: 'audit_logs_viewer',
 } as const;
 export type IdentityV1RolesEnum = typeof IdentityV1RolesEnum[keyof typeof IdentityV1RolesEnum];
 
