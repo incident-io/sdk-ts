@@ -348,6 +348,8 @@ src/models/AuditLogReliabilityReviewSettingsUpdatedMetadataV2.ts
 src/models/AuditLogReliabilityReviewSpendLimitUpdatedMetadataV2.ts
 src/models/AuditLogSCIMGroupSeatMappingChangedMetadataV2.ts
 src/models/AuditLogScheduleOverrideMetadataV2.ts
+src/models/AuditLogStatusPageApprovalRuleUpdatedMetadataV2.ts
+src/models/AuditLogStatusPageIncidentUpdateApprovalBypassedMetadataV2.ts
 src/models/AuditLogTargetV2.ts
 src/models/AuditLogTelemetryDataSourceAccessInheritanceChangedMetadataV2.ts
 src/models/AuditLogTelemetryDataSourceAccessModeChangedMetadataV2.ts
@@ -762,10 +764,15 @@ src/models/AuditLogsSeverityDeletedV1.ts
 src/models/AuditLogsSeverityDeletedV2.ts
 src/models/AuditLogsSeverityUpdatedV1.ts
 src/models/AuditLogsSeverityUpdatedV2.ts
+src/models/AuditLogsStatusPageApprovalRuleUpdatedV1.ts
 src/models/AuditLogsStatusPageCreatedV1.ts
 src/models/AuditLogsStatusPageCreatedV2.ts
 src/models/AuditLogsStatusPageDeletedV1.ts
 src/models/AuditLogsStatusPageDeletedV2.ts
+src/models/AuditLogsStatusPageIncidentUpdateApprovalBypassedV1.ts
+src/models/AuditLogsStatusPageIncidentUpdateApprovalRequestedV1.ts
+src/models/AuditLogsStatusPageIncidentUpdateApprovalRevokedV1.ts
+src/models/AuditLogsStatusPageIncidentUpdateApprovedV1.ts
 src/models/AuditLogsStatusPageSubPageCreatedV1.ts
 src/models/AuditLogsStatusPageSubPageCreatedV2.ts
 src/models/AuditLogsStatusPageSubPageDeletedV1.ts
