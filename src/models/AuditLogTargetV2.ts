@@ -38,6 +38,8 @@ export interface AuditLogTargetV2 {
  * @export
  */
 export const AuditLogTargetV2TypeEnum = {
+    AccessGrant: 'access_grant',
+    AccessGrantSetting: 'access_grant_setting',
     ApiKey: 'api_key',
     Alert: 'alert',
     AlertChatMessageTemplate: 'alert_chat_message_template',

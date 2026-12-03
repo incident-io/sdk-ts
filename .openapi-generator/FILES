@@ -299,6 +299,8 @@ src/models/AnnouncementTemplatesUpdatePayloadV2.ts
 src/models/AnnouncementTemplatesUpdateResultV2.ts
 src/models/AuditLogAPIKeyExpiryMetadataV2.ts
 src/models/AuditLogAPIKeyExpiryPolicyUpdatedMetadataV2.ts
+src/models/AuditLogAccessGrantChangedMetadataV2.ts
+src/models/AuditLogAccessGrantSettingChangedMetadataV2.ts
 src/models/AuditLogActorMetadataV2.ts
 src/models/AuditLogActorV2.ts
 src/models/AuditLogAnnouncementPostTemplateOwningTeamsMetadataV2.ts
@@ -378,6 +380,10 @@ src/models/AuditLogsAPIKeyRotatedV2.ts
 src/models/AuditLogsAPIKeyRotatedV3.ts
 src/models/AuditLogsAPIKeyUpdatedV1.ts
 src/models/AuditLogsAPIKeyUpdatedV2.ts
+src/models/AuditLogsAccessGrantArchivedV1.ts
+src/models/AuditLogsAccessGrantCreatedV1.ts
+src/models/AuditLogsAccessGrantSettingUpdatedV1.ts
+src/models/AuditLogsAccessGrantUpdatedV1.ts
 src/models/AuditLogsActivityLogScrubbedV1.ts
 src/models/AuditLogsActivityLogScrubbedV2.ts
 src/models/AuditLogsAlertChatMessageTemplateCreatedV1.ts
