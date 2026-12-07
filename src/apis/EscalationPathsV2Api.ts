@@ -99,6 +99,7 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for escalationPathsV2Create without sending the request
+     * @deprecated
      */
     async escalationPathsV2CreateRequestOpts(requestParameters: EscalationPathsV2CreateRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['body'] == null) {
@@ -135,8 +136,9 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Create an escalation path.  An escalation path is a series of steps that describe how a page should be escalated, represented as graph, supporting conditional branches based on alert priority and working intervals.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
+     * Deprecated: use <code>POST /v3/escalation_paths</code> instead.  Create an escalation path.  An escalation path is a series of steps that describe how a page should be escalated, represented as graph, supporting conditional branches based on alert priority and working intervals.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
      * Create Escalation Paths V2
+     * @deprecated
      */
     async escalationPathsV2CreateRaw(requestParameters: EscalationPathsV2CreateRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<EscalationPathsCreateResultV2>> {
         const requestOptions = await this.escalationPathsV2CreateRequestOpts(requestParameters);
@@ -146,8 +148,9 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Create an escalation path.  An escalation path is a series of steps that describe how a page should be escalated, represented as graph, supporting conditional branches based on alert priority and working intervals.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
+     * Deprecated: use <code>POST /v3/escalation_paths</code> instead.  Create an escalation path.  An escalation path is a series of steps that describe how a page should be escalated, represented as graph, supporting conditional branches based on alert priority and working intervals.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
      * Create Escalation Paths V2
+     * @deprecated
      */
     async escalationPathsV2Create(requestParameters: EscalationPathsV2CreateRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<EscalationPathsCreateResultV2> {
         const response = await this.escalationPathsV2CreateRaw(requestParameters, initOverrides);
@@ -156,6 +159,7 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for escalationPathsV2Destroy without sending the request
+     * @deprecated
      */
     async escalationPathsV2DestroyRequestOpts(requestParameters: EscalationPathsV2DestroyRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['id'] == null) {
@@ -190,8 +194,9 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Archives an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
+     * Deprecated: use <code>DELETE /v3/escalation_paths/{id}</code> instead.  Archives an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
      * Destroy Escalation Paths V2
+     * @deprecated
      */
     async escalationPathsV2DestroyRaw(requestParameters: EscalationPathsV2DestroyRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<void>> {
         const requestOptions = await this.escalationPathsV2DestroyRequestOpts(requestParameters);
@@ -201,8 +206,9 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Archives an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
+     * Deprecated: use <code>DELETE /v3/escalation_paths/{id}</code> instead.  Archives an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
      * Destroy Escalation Paths V2
+     * @deprecated
      */
     async escalationPathsV2Destroy(requestParameters: EscalationPathsV2DestroyRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<void> {
         await this.escalationPathsV2DestroyRaw(requestParameters, initOverrides);
@@ -210,6 +216,7 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for escalationPathsV2List without sending the request
+     * @deprecated
      */
     async escalationPathsV2ListRequestOpts(requestParameters: EscalationPathsV2ListRequest): Promise<runtime.RequestOpts> {
         const queryParameters: any = {};
@@ -244,8 +251,9 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * List all escalation paths in your account.  An escalation path is a series of steps that describe how a page should be escalated, represented as a graph, supporting conditional branches based on alert priority and working intervals. 
+     * Deprecated: use <code>GET /v3/escalation_paths</code> instead. Returns a 409 if any path branches on escalation urgency.  List all escalation paths in your account.  An escalation path is a series of steps that describe how a page should be escalated, represented as a graph, supporting conditional branches based on alert priority and working intervals. 
      * List Escalation Paths V2
+     * @deprecated
      */
     async escalationPathsV2ListRaw(requestParameters: EscalationPathsV2ListRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<EscalationPathsListResultV2>> {
         const requestOptions = await this.escalationPathsV2ListRequestOpts(requestParameters);
@@ -255,8 +263,9 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * List all escalation paths in your account.  An escalation path is a series of steps that describe how a page should be escalated, represented as a graph, supporting conditional branches based on alert priority and working intervals. 
+     * Deprecated: use <code>GET /v3/escalation_paths</code> instead. Returns a 409 if any path branches on escalation urgency.  List all escalation paths in your account.  An escalation path is a series of steps that describe how a page should be escalated, represented as a graph, supporting conditional branches based on alert priority and working intervals. 
      * List Escalation Paths V2
+     * @deprecated
      */
     async escalationPathsV2List(requestParameters: EscalationPathsV2ListRequest = {}, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<EscalationPathsListResultV2> {
         const response = await this.escalationPathsV2ListRaw(requestParameters, initOverrides);
@@ -265,6 +274,7 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for escalationPathsV2Show without sending the request
+     * @deprecated
      */
     async escalationPathsV2ShowRequestOpts(requestParameters: EscalationPathsV2ShowRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['id'] == null) {
@@ -299,8 +309,9 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Show an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
+     * Deprecated: use <code>GET /v3/escalation_paths/{id}</code> instead. Returns a 409 for a path that branches on escalation urgency.  Show an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
      * Show Escalation Paths V2
+     * @deprecated
      */
     async escalationPathsV2ShowRaw(requestParameters: EscalationPathsV2ShowRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<EscalationPathsShowResultV2>> {
         const requestOptions = await this.escalationPathsV2ShowRequestOpts(requestParameters);
@@ -310,8 +321,9 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Show an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
+     * Deprecated: use <code>GET /v3/escalation_paths/{id}</code> instead. Returns a 409 for a path that branches on escalation urgency.  Show an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
      * Show Escalation Paths V2
+     * @deprecated
      */
     async escalationPathsV2Show(requestParameters: EscalationPathsV2ShowRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<EscalationPathsShowResultV2> {
         const response = await this.escalationPathsV2ShowRaw(requestParameters, initOverrides);
@@ -320,6 +332,7 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for escalationPathsV2Update without sending the request
+     * @deprecated
      */
     async escalationPathsV2UpdateRequestOpts(requestParameters: EscalationPathsV2UpdateRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['id'] == null) {
@@ -364,8 +377,9 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Updates an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
+     * Deprecated: use <code>PUT /v3/escalation_paths/{id}</code> instead.  Updates an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
      * Update Escalation Paths V2
+     * @deprecated
      */
     async escalationPathsV2UpdateRaw(requestParameters: EscalationPathsV2UpdateRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<EscalationPathsUpdateResultV2>> {
         const requestOptions = await this.escalationPathsV2UpdateRequestOpts(requestParameters);
@@ -375,8 +389,9 @@ export class EscalationPathsV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Updates an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
+     * Deprecated: use <code>PUT /v3/escalation_paths/{id}</code> instead.  Updates an escalation path.  We recommend you create escalation paths in the incident.io dashboard where our path builder makes it easy to use conditions and visualise the path. 
      * Update Escalation Paths V2
+     * @deprecated
      */
     async escalationPathsV2Update(requestParameters: EscalationPathsV2UpdateRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<EscalationPathsUpdateResultV2> {
         const response = await this.escalationPathsV2UpdateRaw(requestParameters, initOverrides);

@@ -245,6 +245,7 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for callRoutesV2CreateAllowedCaller without sending the request
+     * @deprecated
      */
     async callRoutesV2CreateAllowedCallerRequestOpts(requestParameters: CallRoutesV2CreateAllowedCallerRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['call_route_id'] == null) {
@@ -289,8 +290,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Allow a number to call this route.
+     * Deprecated: use <code>POST /v3/call_routes/{call_route_id}/allowed_callers</code> instead.  Allow a number to call this route.
      * CreateAllowedCaller Call Routes V2
+     * @deprecated
      */
     async callRoutesV2CreateAllowedCallerRaw(requestParameters: CallRoutesV2CreateAllowedCallerRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<CallRoutesCreateAllowedCallerResultV2>> {
         const requestOptions = await this.callRoutesV2CreateAllowedCallerRequestOpts(requestParameters);
@@ -300,8 +302,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Allow a number to call this route.
+     * Deprecated: use <code>POST /v3/call_routes/{call_route_id}/allowed_callers</code> instead.  Allow a number to call this route.
      * CreateAllowedCaller Call Routes V2
+     * @deprecated
      */
     async callRoutesV2CreateAllowedCaller(requestParameters: CallRoutesV2CreateAllowedCallerRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<CallRoutesCreateAllowedCallerResultV2> {
         const response = await this.callRoutesV2CreateAllowedCallerRaw(requestParameters, initOverrides);
@@ -310,6 +313,7 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for callRoutesV2CreateOption without sending the request
+     * @deprecated
      */
     async callRoutesV2CreateOptionRequestOpts(requestParameters: CallRoutesV2CreateOptionRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['call_route_id'] == null) {
@@ -354,8 +358,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Add an option to a call route\'s phone-tree menu.  Callers hear the menu instead of being routed down the route\'s own path, so adding the first option clears that path. Every plan allows a single option. A menu of two or more options is not on every plan, so get in touch if you need one enabled.
+     * Deprecated: use <code>POST /v3/call_routes/{call_route_id}/options</code> instead.  Add an option to a call route\'s phone-tree menu.  Callers hear the menu instead of being routed down the route\'s own path, so adding the first option clears that path. Every plan allows a single option. A menu of two or more options is not on every plan, so get in touch if you need one enabled.
      * CreateOption Call Routes V2
+     * @deprecated
      */
     async callRoutesV2CreateOptionRaw(requestParameters: CallRoutesV2CreateOptionRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<CallRoutesCreateOptionResultV2>> {
         const requestOptions = await this.callRoutesV2CreateOptionRequestOpts(requestParameters);
@@ -365,8 +370,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Add an option to a call route\'s phone-tree menu.  Callers hear the menu instead of being routed down the route\'s own path, so adding the first option clears that path. Every plan allows a single option. A menu of two or more options is not on every plan, so get in touch if you need one enabled.
+     * Deprecated: use <code>POST /v3/call_routes/{call_route_id}/options</code> instead.  Add an option to a call route\'s phone-tree menu.  Callers hear the menu instead of being routed down the route\'s own path, so adding the first option clears that path. Every plan allows a single option. A menu of two or more options is not on every plan, so get in touch if you need one enabled.
      * CreateOption Call Routes V2
+     * @deprecated
      */
     async callRoutesV2CreateOption(requestParameters: CallRoutesV2CreateOptionRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<CallRoutesCreateOptionResultV2> {
         const response = await this.callRoutesV2CreateOptionRaw(requestParameters, initOverrides);
@@ -375,6 +381,7 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for callRoutesV2DestroyAllowedCaller without sending the request
+     * @deprecated
      */
     async callRoutesV2DestroyAllowedCallerRequestOpts(requestParameters: CallRoutesV2DestroyAllowedCallerRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['call_route_id'] == null) {
@@ -417,8 +424,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Stop allowing a number to call this route.  A route that only answers its allowed callers must keep at least one, so turn use_caller_allowlist off before removing the last number.
+     * Deprecated: use <code>DELETE /v3/call_routes/{call_route_id}/allowed_callers/{id}</code> instead.  Stop allowing a number to call this route.  A route that only answers its allowed callers must keep at least one, so turn use_caller_allowlist off before removing the last number.
      * DestroyAllowedCaller Call Routes V2
+     * @deprecated
      */
     async callRoutesV2DestroyAllowedCallerRaw(requestParameters: CallRoutesV2DestroyAllowedCallerRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<void>> {
         const requestOptions = await this.callRoutesV2DestroyAllowedCallerRequestOpts(requestParameters);
@@ -428,8 +436,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Stop allowing a number to call this route.  A route that only answers its allowed callers must keep at least one, so turn use_caller_allowlist off before removing the last number.
+     * Deprecated: use <code>DELETE /v3/call_routes/{call_route_id}/allowed_callers/{id}</code> instead.  Stop allowing a number to call this route.  A route that only answers its allowed callers must keep at least one, so turn use_caller_allowlist off before removing the last number.
      * DestroyAllowedCaller Call Routes V2
+     * @deprecated
      */
     async callRoutesV2DestroyAllowedCaller(requestParameters: CallRoutesV2DestroyAllowedCallerRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<void> {
         await this.callRoutesV2DestroyAllowedCallerRaw(requestParameters, initOverrides);
@@ -437,6 +446,7 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for callRoutesV2DestroyOption without sending the request
+     * @deprecated
      */
     async callRoutesV2DestroyOptionRequestOpts(requestParameters: CallRoutesV2DestroyOptionRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['call_route_id'] == null) {
@@ -479,8 +489,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Remove an option from a call route\'s phone-tree menu.  A route has to route calls somewhere, so give it a path before removing its last option.
+     * Deprecated: use <code>DELETE /v3/call_routes/{call_route_id}/options/{id}</code> instead.  Remove an option from a call route\'s phone-tree menu.  A route has to route calls somewhere, so give it a path before removing its last option.
      * DestroyOption Call Routes V2
+     * @deprecated
      */
     async callRoutesV2DestroyOptionRaw(requestParameters: CallRoutesV2DestroyOptionRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<void>> {
         const requestOptions = await this.callRoutesV2DestroyOptionRequestOpts(requestParameters);
@@ -490,8 +501,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Remove an option from a call route\'s phone-tree menu.  A route has to route calls somewhere, so give it a path before removing its last option.
+     * Deprecated: use <code>DELETE /v3/call_routes/{call_route_id}/options/{id}</code> instead.  Remove an option from a call route\'s phone-tree menu.  A route has to route calls somewhere, so give it a path before removing its last option.
      * DestroyOption Call Routes V2
+     * @deprecated
      */
     async callRoutesV2DestroyOption(requestParameters: CallRoutesV2DestroyOptionRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<void> {
         await this.callRoutesV2DestroyOptionRaw(requestParameters, initOverrides);
@@ -499,6 +511,7 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for callRoutesV2List without sending the request
+     * @deprecated
      */
     async callRoutesV2ListRequestOpts(requestParameters: CallRoutesV2ListRequest): Promise<runtime.RequestOpts> {
         const queryParameters: any = {};
@@ -533,8 +546,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * List all call routes for this organisation.
+     * Deprecated: use <code>GET /v3/call_routes</code> instead.  List all call routes for this organisation.
      * List Call Routes V2
+     * @deprecated
      */
     async callRoutesV2ListRaw(requestParameters: CallRoutesV2ListRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<CallRoutesListResultV2>> {
         const requestOptions = await this.callRoutesV2ListRequestOpts(requestParameters);
@@ -544,8 +558,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * List all call routes for this organisation.
+     * Deprecated: use <code>GET /v3/call_routes</code> instead.  List all call routes for this organisation.
      * List Call Routes V2
+     * @deprecated
      */
     async callRoutesV2List(requestParameters: CallRoutesV2ListRequest = {}, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<CallRoutesListResultV2> {
         const response = await this.callRoutesV2ListRaw(requestParameters, initOverrides);
@@ -554,6 +569,7 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for callRoutesV2ListAllowedCallers without sending the request
+     * @deprecated
      */
     async callRoutesV2ListAllowedCallersRequestOpts(requestParameters: CallRoutesV2ListAllowedCallersRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['call_route_id'] == null) {
@@ -588,8 +604,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * List the numbers allowed to call a route.
+     * Deprecated: use <code>GET /v3/call_routes/{call_route_id}/allowed_callers</code> instead.  List the numbers allowed to call a route.
      * ListAllowedCallers Call Routes V2
+     * @deprecated
      */
     async callRoutesV2ListAllowedCallersRaw(requestParameters: CallRoutesV2ListAllowedCallersRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<CallRoutesListAllowedCallersResultV2>> {
         const requestOptions = await this.callRoutesV2ListAllowedCallersRequestOpts(requestParameters);
@@ -599,8 +616,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * List the numbers allowed to call a route.
+     * Deprecated: use <code>GET /v3/call_routes/{call_route_id}/allowed_callers</code> instead.  List the numbers allowed to call a route.
      * ListAllowedCallers Call Routes V2
+     * @deprecated
      */
     async callRoutesV2ListAllowedCallers(requestParameters: CallRoutesV2ListAllowedCallersRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<CallRoutesListAllowedCallersResultV2> {
         const response = await this.callRoutesV2ListAllowedCallersRaw(requestParameters, initOverrides);
@@ -609,6 +627,7 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for callRoutesV2ListOptions without sending the request
+     * @deprecated
      */
     async callRoutesV2ListOptionsRequestOpts(requestParameters: CallRoutesV2ListOptionsRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['call_route_id'] == null) {
@@ -643,8 +662,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * List a call route\'s phone-tree options, in the order callers hear them.
+     * Deprecated: use <code>GET /v3/call_routes/{call_route_id}/options</code> instead.  List a call route\'s phone-tree options, in the order callers hear them.
      * ListOptions Call Routes V2
+     * @deprecated
      */
     async callRoutesV2ListOptionsRaw(requestParameters: CallRoutesV2ListOptionsRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<CallRoutesListOptionsResultV2>> {
         const requestOptions = await this.callRoutesV2ListOptionsRequestOpts(requestParameters);
@@ -654,8 +674,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * List a call route\'s phone-tree options, in the order callers hear them.
+     * Deprecated: use <code>GET /v3/call_routes/{call_route_id}/options</code> instead.  List a call route\'s phone-tree options, in the order callers hear them.
      * ListOptions Call Routes V2
+     * @deprecated
      */
     async callRoutesV2ListOptions(requestParameters: CallRoutesV2ListOptionsRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<CallRoutesListOptionsResultV2> {
         const response = await this.callRoutesV2ListOptionsRaw(requestParameters, initOverrides);
@@ -664,6 +685,7 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for callRoutesV2Show without sending the request
+     * @deprecated
      */
     async callRoutesV2ShowRequestOpts(requestParameters: CallRoutesV2ShowRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['id'] == null) {
@@ -698,8 +720,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Show a single call route.
+     * Deprecated: use <code>GET /v3/call_routes/{id}</code> instead.  Show a single call route.
      * Show Call Routes V2
+     * @deprecated
      */
     async callRoutesV2ShowRaw(requestParameters: CallRoutesV2ShowRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<CallRoutesShowResultV2>> {
         const requestOptions = await this.callRoutesV2ShowRequestOpts(requestParameters);
@@ -709,8 +732,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Show a single call route.
+     * Deprecated: use <code>GET /v3/call_routes/{id}</code> instead.  Show a single call route.
      * Show Call Routes V2
+     * @deprecated
      */
     async callRoutesV2Show(requestParameters: CallRoutesV2ShowRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<CallRoutesShowResultV2> {
         const response = await this.callRoutesV2ShowRaw(requestParameters, initOverrides);
@@ -719,6 +743,7 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for callRoutesV2ShowAllowedCaller without sending the request
+     * @deprecated
      */
     async callRoutesV2ShowAllowedCallerRequestOpts(requestParameters: CallRoutesV2ShowAllowedCallerRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['call_route_id'] == null) {
@@ -761,8 +786,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Show a single allowed caller.
+     * Deprecated: use <code>GET /v3/call_routes/{call_route_id}/allowed_callers/{id}</code> instead.  Show a single allowed caller.
      * ShowAllowedCaller Call Routes V2
+     * @deprecated
      */
     async callRoutesV2ShowAllowedCallerRaw(requestParameters: CallRoutesV2ShowAllowedCallerRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<CallRoutesShowAllowedCallerResultV2>> {
         const requestOptions = await this.callRoutesV2ShowAllowedCallerRequestOpts(requestParameters);
@@ -772,8 +798,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Show a single allowed caller.
+     * Deprecated: use <code>GET /v3/call_routes/{call_route_id}/allowed_callers/{id}</code> instead.  Show a single allowed caller.
      * ShowAllowedCaller Call Routes V2
+     * @deprecated
      */
     async callRoutesV2ShowAllowedCaller(requestParameters: CallRoutesV2ShowAllowedCallerRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<CallRoutesShowAllowedCallerResultV2> {
         const response = await this.callRoutesV2ShowAllowedCallerRaw(requestParameters, initOverrides);
@@ -782,6 +809,7 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for callRoutesV2ShowOption without sending the request
+     * @deprecated
      */
     async callRoutesV2ShowOptionRequestOpts(requestParameters: CallRoutesV2ShowOptionRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['call_route_id'] == null) {
@@ -824,8 +852,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Show a single phone-tree option.
+     * Deprecated: use <code>GET /v3/call_routes/{call_route_id}/options/{id}</code> instead.  Show a single phone-tree option.
      * ShowOption Call Routes V2
+     * @deprecated
      */
     async callRoutesV2ShowOptionRaw(requestParameters: CallRoutesV2ShowOptionRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<CallRoutesShowOptionResultV2>> {
         const requestOptions = await this.callRoutesV2ShowOptionRequestOpts(requestParameters);
@@ -835,8 +864,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Show a single phone-tree option.
+     * Deprecated: use <code>GET /v3/call_routes/{call_route_id}/options/{id}</code> instead.  Show a single phone-tree option.
      * ShowOption Call Routes V2
+     * @deprecated
      */
     async callRoutesV2ShowOption(requestParameters: CallRoutesV2ShowOptionRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<CallRoutesShowOptionResultV2> {
         const response = await this.callRoutesV2ShowOptionRaw(requestParameters, initOverrides);
@@ -845,6 +875,7 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for callRoutesV2Update without sending the request
+     * @deprecated
      */
     async callRoutesV2UpdateRequestOpts(requestParameters: CallRoutesV2UpdateRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['id'] == null) {
@@ -889,8 +920,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Replace a call route\'s configuration.  Sending a path retires any phone-tree menu on the route. Send an empty path to keep the menu.
+     * Deprecated: use <code>PUT /v3/call_routes/{id}</code> instead.  Replace a call route\'s configuration.  Sending a path retires any phone-tree menu on the route. Send an empty path to keep the menu.
      * Update Call Routes V2
+     * @deprecated
      */
     async callRoutesV2UpdateRaw(requestParameters: CallRoutesV2UpdateRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<CallRoutesUpdateResultV2>> {
         const requestOptions = await this.callRoutesV2UpdateRequestOpts(requestParameters);
@@ -900,8 +932,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Replace a call route\'s configuration.  Sending a path retires any phone-tree menu on the route. Send an empty path to keep the menu.
+     * Deprecated: use <code>PUT /v3/call_routes/{id}</code> instead.  Replace a call route\'s configuration.  Sending a path retires any phone-tree menu on the route. Send an empty path to keep the menu.
      * Update Call Routes V2
+     * @deprecated
      */
     async callRoutesV2Update(requestParameters: CallRoutesV2UpdateRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<CallRoutesUpdateResultV2> {
         const response = await this.callRoutesV2UpdateRaw(requestParameters, initOverrides);
@@ -910,6 +943,7 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for callRoutesV2UpdateAllowedCaller without sending the request
+     * @deprecated
      */
     async callRoutesV2UpdateAllowedCallerRequestOpts(requestParameters: CallRoutesV2UpdateAllowedCallerRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['call_route_id'] == null) {
@@ -962,8 +996,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Replace an allowed caller\'s number and label.
+     * Deprecated: use <code>PUT /v3/call_routes/{call_route_id}/allowed_callers/{id}</code> instead.  Replace an allowed caller\'s number and label.
      * UpdateAllowedCaller Call Routes V2
+     * @deprecated
      */
     async callRoutesV2UpdateAllowedCallerRaw(requestParameters: CallRoutesV2UpdateAllowedCallerRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<CallRoutesUpdateAllowedCallerResultV2>> {
         const requestOptions = await this.callRoutesV2UpdateAllowedCallerRequestOpts(requestParameters);
@@ -973,8 +1008,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Replace an allowed caller\'s number and label.
+     * Deprecated: use <code>PUT /v3/call_routes/{call_route_id}/allowed_callers/{id}</code> instead.  Replace an allowed caller\'s number and label.
      * UpdateAllowedCaller Call Routes V2
+     * @deprecated
      */
     async callRoutesV2UpdateAllowedCaller(requestParameters: CallRoutesV2UpdateAllowedCallerRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<CallRoutesUpdateAllowedCallerResultV2> {
         const response = await this.callRoutesV2UpdateAllowedCallerRaw(requestParameters, initOverrides);
@@ -983,6 +1019,7 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for callRoutesV2UpdateOption without sending the request
+     * @deprecated
      */
     async callRoutesV2UpdateOptionRequestOpts(requestParameters: CallRoutesV2UpdateOptionRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['call_route_id'] == null) {
@@ -1035,8 +1072,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Replace a phone-tree option.  Two live options can\'t share a digit, so moving an option onto a digit the menu already uses is rejected.
+     * Deprecated: use <code>PUT /v3/call_routes/{call_route_id}/options/{id}</code> instead.  Replace a phone-tree option.  Two live options can\'t share a digit, so moving an option onto a digit the menu already uses is rejected.
      * UpdateOption Call Routes V2
+     * @deprecated
      */
     async callRoutesV2UpdateOptionRaw(requestParameters: CallRoutesV2UpdateOptionRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<CallRoutesUpdateOptionResultV2>> {
         const requestOptions = await this.callRoutesV2UpdateOptionRequestOpts(requestParameters);
@@ -1046,8 +1084,9 @@ export class CallRoutesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Replace a phone-tree option.  Two live options can\'t share a digit, so moving an option onto a digit the menu already uses is rejected.
+     * Deprecated: use <code>PUT /v3/call_routes/{call_route_id}/options/{id}</code> instead.  Replace a phone-tree option.  Two live options can\'t share a digit, so moving an option onto a digit the menu already uses is rejected.
      * UpdateOption Call Routes V2
+     * @deprecated
      */
     async callRoutesV2UpdateOption(requestParameters: CallRoutesV2UpdateOptionRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<CallRoutesUpdateOptionResultV2> {
         const response = await this.callRoutesV2UpdateOptionRaw(requestParameters, initOverrides);

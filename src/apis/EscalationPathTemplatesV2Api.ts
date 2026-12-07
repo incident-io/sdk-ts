@@ -103,6 +103,7 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for escalationPathTemplatesV2Create without sending the request
+     * @deprecated
      */
     async escalationPathTemplatesV2CreateRequestOpts(requestParameters: EscalationPathTemplatesV2CreateRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['body'] == null) {
@@ -139,8 +140,9 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Create a new escalation path template.
+     * Deprecated: use <code>POST /v3/escalation_path_templates</code> instead.  Create a new escalation path template.
      * Create Escalation Path Templates V2
+     * @deprecated
      */
     async escalationPathTemplatesV2CreateRaw(requestParameters: EscalationPathTemplatesV2CreateRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<EscalationPathTemplatesCreateResultV2>> {
         const requestOptions = await this.escalationPathTemplatesV2CreateRequestOpts(requestParameters);
@@ -150,8 +152,9 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Create a new escalation path template.
+     * Deprecated: use <code>POST /v3/escalation_path_templates</code> instead.  Create a new escalation path template.
      * Create Escalation Path Templates V2
+     * @deprecated
      */
     async escalationPathTemplatesV2Create(requestParameters: EscalationPathTemplatesV2CreateRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<EscalationPathTemplatesCreateResultV2> {
         const response = await this.escalationPathTemplatesV2CreateRaw(requestParameters, initOverrides);
@@ -160,6 +163,7 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for escalationPathTemplatesV2Destroy without sending the request
+     * @deprecated
      */
     async escalationPathTemplatesV2DestroyRequestOpts(requestParameters: EscalationPathTemplatesV2DestroyRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['id'] == null) {
@@ -194,8 +198,9 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Archives a particular escalation path template.
+     * Deprecated: use <code>DELETE /v3/escalation_path_templates/{id}</code> instead.  Archives a particular escalation path template.
      * Destroy Escalation Path Templates V2
+     * @deprecated
      */
     async escalationPathTemplatesV2DestroyRaw(requestParameters: EscalationPathTemplatesV2DestroyRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<void>> {
         const requestOptions = await this.escalationPathTemplatesV2DestroyRequestOpts(requestParameters);
@@ -205,8 +210,9 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Archives a particular escalation path template.
+     * Deprecated: use <code>DELETE /v3/escalation_path_templates/{id}</code> instead.  Archives a particular escalation path template.
      * Destroy Escalation Path Templates V2
+     * @deprecated
      */
     async escalationPathTemplatesV2Destroy(requestParameters: EscalationPathTemplatesV2DestroyRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<void> {
         await this.escalationPathTemplatesV2DestroyRaw(requestParameters, initOverrides);
@@ -214,6 +220,7 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for escalationPathTemplatesV2List without sending the request
+     * @deprecated
      */
     async escalationPathTemplatesV2ListRequestOpts(requestParameters: EscalationPathTemplatesV2ListRequest): Promise<runtime.RequestOpts> {
         const queryParameters: any = {};
@@ -252,8 +259,9 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * List active escalation path templates.
+     * Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Returns a 409 if any template branches on escalation urgency.  List active escalation path templates.
      * List Escalation Path Templates V2
+     * @deprecated
      */
     async escalationPathTemplatesV2ListRaw(requestParameters: EscalationPathTemplatesV2ListRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<EscalationPathTemplatesListResultV2>> {
         const requestOptions = await this.escalationPathTemplatesV2ListRequestOpts(requestParameters);
@@ -263,8 +271,9 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * List active escalation path templates.
+     * Deprecated: use <code>GET /v3/escalation_path_templates</code> instead. Returns a 409 if any template branches on escalation urgency.  List active escalation path templates.
      * List Escalation Path Templates V2
+     * @deprecated
      */
     async escalationPathTemplatesV2List(requestParameters: EscalationPathTemplatesV2ListRequest = {}, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<EscalationPathTemplatesListResultV2> {
         const response = await this.escalationPathTemplatesV2ListRaw(requestParameters, initOverrides);
@@ -273,6 +282,7 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for escalationPathTemplatesV2Show without sending the request
+     * @deprecated
      */
     async escalationPathTemplatesV2ShowRequestOpts(requestParameters: EscalationPathTemplatesV2ShowRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['id'] == null) {
@@ -307,8 +317,9 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Show a particular escalation path template.
+     * Deprecated: use <code>GET /v3/escalation_path_templates/{id}</code> instead. Returns a 409 for a template that branches on escalation urgency.  Show a particular escalation path template.
      * Show Escalation Path Templates V2
+     * @deprecated
      */
     async escalationPathTemplatesV2ShowRaw(requestParameters: EscalationPathTemplatesV2ShowRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<EscalationPathTemplatesShowResultV2>> {
         const requestOptions = await this.escalationPathTemplatesV2ShowRequestOpts(requestParameters);
@@ -318,8 +329,9 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Show a particular escalation path template.
+     * Deprecated: use <code>GET /v3/escalation_path_templates/{id}</code> instead. Returns a 409 for a template that branches on escalation urgency.  Show a particular escalation path template.
      * Show Escalation Path Templates V2
+     * @deprecated
      */
     async escalationPathTemplatesV2Show(requestParameters: EscalationPathTemplatesV2ShowRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<EscalationPathTemplatesShowResultV2> {
         const response = await this.escalationPathTemplatesV2ShowRaw(requestParameters, initOverrides);
@@ -328,6 +340,7 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
 
     /**
      * Creates request options for escalationPathTemplatesV2Update without sending the request
+     * @deprecated
      */
     async escalationPathTemplatesV2UpdateRequestOpts(requestParameters: EscalationPathTemplatesV2UpdateRequest): Promise<runtime.RequestOpts> {
         if (requestParameters['id'] == null) {
@@ -372,8 +385,9 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Update a particular escalation path template.
+     * Deprecated: use <code>PUT /v3/escalation_path_templates/{id}</code> instead.  Update a particular escalation path template.
      * Update Escalation Path Templates V2
+     * @deprecated
      */
     async escalationPathTemplatesV2UpdateRaw(requestParameters: EscalationPathTemplatesV2UpdateRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<EscalationPathTemplatesUpdateResultV2>> {
         const requestOptions = await this.escalationPathTemplatesV2UpdateRequestOpts(requestParameters);
@@ -383,8 +397,9 @@ export class EscalationPathTemplatesV2Api extends runtime.BaseAPI {
     }
 
     /**
-     * Update a particular escalation path template.
+     * Deprecated: use <code>PUT /v3/escalation_path_templates/{id}</code> instead.  Update a particular escalation path template.
      * Update Escalation Path Templates V2
+     * @deprecated
      */
     async escalationPathTemplatesV2Update(requestParameters: EscalationPathTemplatesV2UpdateRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<EscalationPathTemplatesUpdateResultV2> {
         const response = await this.escalationPathTemplatesV2UpdateRaw(requestParameters, initOverrides);
