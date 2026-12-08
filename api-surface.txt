@@ -32345,6 +32345,7 @@ interface AlertRuleEscalateActionV3
 interface AlertRuleEscalateActionV3.auto_cancel?
 interface AlertRuleEscalateActionV3.escalation_paths?
 interface AlertRuleEscalateActionV3.grace_period_seconds?
+interface AlertRuleEscalateActionV3.is_private?
 interface AlertRuleEscalateActionV3.mode?
 interface AlertRuleEscalateActionV3.urgency?
 interface AlertRuleEscalateActionV3.users?

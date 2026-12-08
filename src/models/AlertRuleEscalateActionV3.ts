@@ -40,6 +40,10 @@ export interface AlertRuleEscalateActionV3 {
      */
     grace_period_seconds?: number;
     /**
+     * Page privately. A private escalation notifies only private Slack channels, and only the people it pages and people who can see its private incident can see it. A private alert makes it private anyway. A later escalation linked to a public incident is public. Omit it on update to keep the current value. Defaults to false.
+     */
+    is_private?: boolean;
+    /**
      * How an alert that joins a group pages. on_each_new_alert pages for every alert. on_priority_increase pages a target only when the alert's priority is above every live page the group already has to that target. Defaults to on_each_new_alert.
      */
     mode?: AlertRuleEscalateActionV3ModeEnum;
@@ -84,6 +88,7 @@ export function AlertRuleEscalateActionV3FromJSONTyped(json: any, ignoreDiscrimi
         'auto_cancel': json['auto_cancel'] == null ? undefined : json['auto_cancel'],
         'escalation_paths': json['escalation_paths'] == null ? undefined : EngineParamBindingPayloadV3FromJSON(json['escalation_paths']),
         'grace_period_seconds': json['grace_period_seconds'] == null ? undefined : json['grace_period_seconds'],
+        'is_private': json['is_private'] == null ? undefined : json['is_private'],
         'mode': json['mode'] == null ? undefined : json['mode'],
         'urgency': json['urgency'] == null ? undefined : EngineParamBindingPayloadV3FromJSON(json['urgency']),
         'users': json['users'] == null ? undefined : EngineParamBindingPayloadV3FromJSON(json['users']),
@@ -104,6 +109,7 @@ export function AlertRuleEscalateActionV3ToJSONTyped(value?: AlertRuleEscalateAc
         'auto_cancel': value['auto_cancel'],
         'escalation_paths': EngineParamBindingPayloadV3ToJSON(value['escalation_paths']),
         'grace_period_seconds': value['grace_period_seconds'],
+        'is_private': value['is_private'],
         'mode': value['mode'],
         'urgency': EngineParamBindingPayloadV3ToJSON(value['urgency']),
         'users': EngineParamBindingPayloadV3ToJSON(value['users']),
