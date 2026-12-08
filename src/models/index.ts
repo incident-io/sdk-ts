@@ -710,6 +710,7 @@ export * from './AuditLogsStatusPageCreatedV1.js';
 export * from './AuditLogsStatusPageCreatedV2.js';
 export * from './AuditLogsStatusPageDeletedV1.js';
 export * from './AuditLogsStatusPageDeletedV2.js';
+export * from './AuditLogsStatusPageGuidanceConfigUpdatedV1.js';
 export * from './AuditLogsStatusPageIncidentUpdateApprovalBypassedV1.js';
 export * from './AuditLogsStatusPageIncidentUpdateApprovalRequestedV1.js';
 export * from './AuditLogsStatusPageIncidentUpdateApprovalRevokedV1.js';

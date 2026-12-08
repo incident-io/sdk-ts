@@ -786,6 +786,7 @@ src/models/AuditLogsStatusPageCreatedV1.ts
 src/models/AuditLogsStatusPageCreatedV2.ts
 src/models/AuditLogsStatusPageDeletedV1.ts
 src/models/AuditLogsStatusPageDeletedV2.ts
+src/models/AuditLogsStatusPageGuidanceConfigUpdatedV1.ts
 src/models/AuditLogsStatusPageIncidentUpdateApprovalBypassedV1.ts
 src/models/AuditLogsStatusPageIncidentUpdateApprovalRequestedV1.ts
 src/models/AuditLogsStatusPageIncidentUpdateApprovalRevokedV1.ts
