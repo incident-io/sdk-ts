@@ -10368,6 +10368,18 @@ function AlertRuleActionV3ToJSONTyped #0
 function AlertRuleActionV3ToJSONTyped #0?
 function AlertRuleActionV3ToJSONTyped #1
 function AlertRuleActionV3ToJSONTyped #1?
+function AlertRuleBlockPayloadV3FromJSON
+function AlertRuleBlockPayloadV3FromJSON #0
+function AlertRuleBlockPayloadV3FromJSONTyped
+function AlertRuleBlockPayloadV3FromJSONTyped #0
+function AlertRuleBlockPayloadV3FromJSONTyped #1
+function AlertRuleBlockPayloadV3ToJSON
+function AlertRuleBlockPayloadV3ToJSON #0
+function AlertRuleBlockPayloadV3ToJSONTyped
+function AlertRuleBlockPayloadV3ToJSONTyped #0
+function AlertRuleBlockPayloadV3ToJSONTyped #0?
+function AlertRuleBlockPayloadV3ToJSONTyped #1
+function AlertRuleBlockPayloadV3ToJSONTyped #1?
 function AlertRuleBlockV3FromJSON
 function AlertRuleBlockV3FromJSON #0
 function AlertRuleBlockV3FromJSONTyped
@@ -28499,6 +28511,8 @@ function instanceOfAlertRoutesUpdateResultV3
 function instanceOfAlertRoutesUpdateResultV3 #0
 function instanceOfAlertRuleActionV3
 function instanceOfAlertRuleActionV3 #0
+function instanceOfAlertRuleBlockPayloadV3
+function instanceOfAlertRuleBlockPayloadV3 #0
 function instanceOfAlertRuleBlockV3
 function instanceOfAlertRuleBlockV3 #0
 function instanceOfAlertRuleBranchV3
@@ -32293,8 +32307,14 @@ interface AlertRuleActionV3.id?
 interface AlertRuleActionV3.post_microsoft_teams?
 interface AlertRuleActionV3.post_slack?
 interface AlertRuleActionV3.type
+interface AlertRuleBlockPayloadV3
+interface AlertRuleBlockPayloadV3.branches
+interface AlertRuleBlockPayloadV3.enabled?
+interface AlertRuleBlockPayloadV3.id
+interface AlertRuleBlockPayloadV3.message_template?
 interface AlertRuleBlockV3
 interface AlertRuleBlockV3.branches
+interface AlertRuleBlockV3.enabled
 interface AlertRuleBlockV3.id
 interface AlertRuleBlockV3.message_template?
 interface AlertRuleBranchV3

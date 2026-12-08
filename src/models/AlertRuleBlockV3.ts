@@ -39,6 +39,10 @@ export interface AlertRuleBlockV3 {
      */
     branches: Array<AlertRuleBranchV3>;
     /**
+     * Whether the block runs. A disabled block is kept, but never matches an alert.
+     */
+    enabled: boolean;
+    /**
      * Identifier for this block, unique within the set. Choose a readable key and send the same one on every update, so the block keeps its identity.
      */
     id: string;
@@ -53,6 +57,7 @@ export interface AlertRuleBlockV3 {
  */
 export function instanceOfAlertRuleBlockV3(value: object): value is AlertRuleBlockV3 {
     if (!('branches' in value) || value['branches'] === undefined) return false;
+    if (!('enabled' in value) || value['enabled'] === undefined) return false;
     if (!('id' in value) || value['id'] === undefined) return false;
     return true;
 }
@@ -68,6 +73,7 @@ export function AlertRuleBlockV3FromJSONTyped(json: any, ignoreDiscriminator: bo
     return {
         
         'branches': ((json['branches'] as Array<any>).map(AlertRuleBranchV3FromJSON)),
+        'enabled': json['enabled'],
         'id': json['id'],
         'message_template': json['message_template'] == null ? undefined : EngineParamBindingPayloadV3FromJSON(json['message_template']),
     };
@@ -85,6 +91,7 @@ export function AlertRuleBlockV3ToJSONTyped(value?: AlertRuleBlockV3 | null, ign
     return {
         
         'branches': ((value['branches'] as Array<any>).map(AlertRuleBranchV3ToJSON)),
+        'enabled': value['enabled'],
         'id': value['id'],
         'message_template': EngineParamBindingPayloadV3ToJSON(value['message_template']),
     };

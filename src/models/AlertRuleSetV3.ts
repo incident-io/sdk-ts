@@ -42,7 +42,7 @@ import {
  */
 export interface AlertRuleSetV3 {
     /**
-     * The blocks of rules, in order. Every block runs for an alert.
+     * The blocks of rules, in order. Every enabled block runs for an alert.
      */
     blocks: Array<AlertRuleBlockV3>;
     /**

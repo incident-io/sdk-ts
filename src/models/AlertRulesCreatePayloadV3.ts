@@ -20,6 +20,13 @@ import {
     ExpressionPayloadV3ToJSON,
     ExpressionPayloadV3ToJSONTyped,
 } from './ExpressionPayloadV3.js';
+import type { AlertRuleBlockPayloadV3 } from './AlertRuleBlockPayloadV3.js';
+import {
+    AlertRuleBlockPayloadV3FromJSON,
+    AlertRuleBlockPayloadV3FromJSONTyped,
+    AlertRuleBlockPayloadV3ToJSON,
+    AlertRuleBlockPayloadV3ToJSONTyped,
+} from './AlertRuleBlockPayloadV3.js';
 import type { EngineParamBindingPayloadV3 } from './EngineParamBindingPayloadV3.js';
 import {
     EngineParamBindingPayloadV3FromJSON,
@@ -27,13 +34,6 @@ import {
     EngineParamBindingPayloadV3ToJSON,
     EngineParamBindingPayloadV3ToJSONTyped,
 } from './EngineParamBindingPayloadV3.js';
-import type { AlertRuleBlockV3 } from './AlertRuleBlockV3.js';
-import {
-    AlertRuleBlockV3FromJSON,
-    AlertRuleBlockV3FromJSONTyped,
-    AlertRuleBlockV3ToJSON,
-    AlertRuleBlockV3ToJSONTyped,
-} from './AlertRuleBlockV3.js';
 
 /**
  * 
@@ -42,9 +42,9 @@ import {
  */
 export interface AlertRulesCreatePayloadV3 {
     /**
-     * The blocks of rules, in order. Every block runs for an alert.
+     * The blocks of rules, in order. Every enabled block runs for an alert.
      */
-    blocks: Array<AlertRuleBlockV3>;
+    blocks: Array<AlertRuleBlockPayloadV3>;
     /**
      * Expressions the blocks' conditions and actions reference. Omit it when the rules use none.
      */
@@ -94,7 +94,7 @@ export function AlertRulesCreatePayloadV3FromJSONTyped(json: any, ignoreDiscrimi
     }
     return {
         
-        'blocks': ((json['blocks'] as Array<any>).map(AlertRuleBlockV3FromJSON)),
+        'blocks': ((json['blocks'] as Array<any>).map(AlertRuleBlockPayloadV3FromJSON)),
         'expressions': json['expressions'] == null ? undefined : ((json['expressions'] as Array<any>).map(ExpressionPayloadV3FromJSON)),
         'kind': json['kind'],
         'message_template': json['message_template'] == null ? undefined : EngineParamBindingPayloadV3FromJSON(json['message_template']),
@@ -113,7 +113,7 @@ export function AlertRulesCreatePayloadV3ToJSONTyped(value?: AlertRulesCreatePay
 
     return {
         
-        'blocks': ((value['blocks'] as Array<any>).map(AlertRuleBlockV3ToJSON)),
+        'blocks': ((value['blocks'] as Array<any>).map(AlertRuleBlockPayloadV3ToJSON)),
         'expressions': value['expressions'] == null ? undefined : ((value['expressions'] as Array<any>).map(ExpressionPayloadV3ToJSON)),
         'kind': value['kind'],
         'message_template': EngineParamBindingPayloadV3ToJSON(value['message_template']),

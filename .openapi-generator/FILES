@@ -228,6 +228,7 @@ src/models/AlertRoutesUpdatePayloadV3.ts
 src/models/AlertRoutesUpdateResultV2.ts
 src/models/AlertRoutesUpdateResultV3.ts
 src/models/AlertRuleActionV3.ts
+src/models/AlertRuleBlockPayloadV3.ts
 src/models/AlertRuleBlockV3.ts
 src/models/AlertRuleBranchV3.ts
 src/models/AlertRuleCreateIncidentActionV3.ts

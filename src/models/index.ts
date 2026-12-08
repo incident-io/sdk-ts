@@ -152,6 +152,7 @@ export * from './AlertRoutesUpdatePayloadV3.js';
 export * from './AlertRoutesUpdateResultV2.js';
 export * from './AlertRoutesUpdateResultV3.js';
 export * from './AlertRuleActionV3.js';
+export * from './AlertRuleBlockPayloadV3.js';
 export * from './AlertRuleBlockV3.js';
 export * from './AlertRuleBranchV3.js';
 export * from './AlertRuleCreateIncidentActionV3.js';
