@@ -331,6 +331,7 @@ src/models/AuditLogIntegrationUpdatedMetadataV2.ts
 src/models/AuditLogInvestigationConfigUpdatedMetadataV2.ts
 src/models/AuditLogInvestigationTriggerMetadataV2.ts
 src/models/AuditLogMicrosoftEntraTenantLinkedMetadataV2.ts
+src/models/AuditLogMicrosoftEntraTenantUnlinkedMetadataV2.ts
 src/models/AuditLogMobileIntuneEnabledSettingUpdatedMetadataV2.ts
 src/models/AuditLogMobileKeyArchivedMetadataV2.ts
 src/models/AuditLogMobileKeyCreatedMetadataV2.ts
@@ -615,6 +616,7 @@ src/models/AuditLogsMaintenanceWindowUpdatedV1.ts
 src/models/AuditLogsMaintenanceWindowUpdatedV2.ts
 src/models/AuditLogsMicrosoftEntraTenantLinkedV1.ts
 src/models/AuditLogsMicrosoftEntraTenantLinkedV2.ts
+src/models/AuditLogsMicrosoftEntraTenantUnlinkedV1.ts
 src/models/AuditLogsMobileIntuneEnabledSettingUpdatedV1.ts
 src/models/AuditLogsMobileIntuneEnabledSettingUpdatedV2.ts
 src/models/AuditLogsMobileKeyArchivedV1.ts
