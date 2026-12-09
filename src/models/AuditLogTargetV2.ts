@@ -127,6 +127,7 @@ export const AuditLogTargetV2TypeEnum = {
     ActivityLog: 'activity_log',
     TimelineItem: 'timeline_item',
     OnCallUpsellRequest: 'on_call_upsell_request',
+    CreditTermsAcceptance: 'credit_terms_acceptance',
 } as const;
 export type AuditLogTargetV2TypeEnum = typeof AuditLogTargetV2TypeEnum[keyof typeof AuditLogTargetV2TypeEnum];
 

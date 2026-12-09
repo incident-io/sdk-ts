@@ -87,6 +87,7 @@ export const APIKeyRoleV1NameEnum = {
     AccessControlManage: 'access_control_manage',
     AuditLogsViewer: 'audit_logs_viewer',
     IncidentAlertsLink: 'incident_alerts_link',
+    PostIncidentTasksEditor: 'post_incident_tasks_editor',
 } as const;
 export type APIKeyRoleV1NameEnum = typeof APIKeyRoleV1NameEnum[keyof typeof APIKeyRoleV1NameEnum];
 

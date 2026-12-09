@@ -4274,6 +4274,7 @@ const APIKeyRoleV1NameEnum.PayReportsViewer = "pay_reports_viewer"
 const APIKeyRoleV1NameEnum.PoliciesViewer = "policies_viewer"
 const APIKeyRoleV1NameEnum.PolicyFindingsManage = "policy_findings_manage"
 const APIKeyRoleV1NameEnum.PostIncidentFlowOptOut = "post_incident_flow_opt_out"
+const APIKeyRoleV1NameEnum.PostIncidentTasksEditor = "post_incident_tasks_editor"
 const APIKeyRoleV1NameEnum.PostmortemsManage = "postmortems_manage"
 const APIKeyRoleV1NameEnum.PrivateEscalationWorkflowsEditor = "private_escalation_workflows_editor"
 const APIKeyRoleV1NameEnum.PrivatePoliciesEditor = "private_policies_editor"
@@ -4343,6 +4344,7 @@ const APIKeysCreatePayloadV1RoleNamesEnum.PayReportsViewer = "pay_reports_viewer
 const APIKeysCreatePayloadV1RoleNamesEnum.PoliciesViewer = "policies_viewer"
 const APIKeysCreatePayloadV1RoleNamesEnum.PolicyFindingsManage = "policy_findings_manage"
 const APIKeysCreatePayloadV1RoleNamesEnum.PostIncidentFlowOptOut = "post_incident_flow_opt_out"
+const APIKeysCreatePayloadV1RoleNamesEnum.PostIncidentTasksEditor = "post_incident_tasks_editor"
 const APIKeysCreatePayloadV1RoleNamesEnum.PostmortemsManage = "postmortems_manage"
 const APIKeysCreatePayloadV1RoleNamesEnum.PrivateEscalationWorkflowsEditor = "private_escalation_workflows_editor"
 const APIKeysCreatePayloadV1RoleNamesEnum.PrivatePoliciesEditor = "private_policies_editor"
@@ -4412,6 +4414,7 @@ const APIKeysUpdatePayloadV1RoleNamesEnum.PayReportsViewer = "pay_reports_viewer
 const APIKeysUpdatePayloadV1RoleNamesEnum.PoliciesViewer = "policies_viewer"
 const APIKeysUpdatePayloadV1RoleNamesEnum.PolicyFindingsManage = "policy_findings_manage"
 const APIKeysUpdatePayloadV1RoleNamesEnum.PostIncidentFlowOptOut = "post_incident_flow_opt_out"
+const APIKeysUpdatePayloadV1RoleNamesEnum.PostIncidentTasksEditor = "post_incident_tasks_editor"
 const APIKeysUpdatePayloadV1RoleNamesEnum.PostmortemsManage = "postmortems_manage"
 const APIKeysUpdatePayloadV1RoleNamesEnum.PrivateEscalationWorkflowsEditor = "private_escalation_workflows_editor"
 const APIKeysUpdatePayloadV1RoleNamesEnum.PrivatePoliciesEditor = "private_policies_editor"
@@ -4959,6 +4962,7 @@ const AuditLogTargetV2TypeEnum.CatalogEntry = "catalog_entry"
 const AuditLogTargetV2TypeEnum.CatalogType = "catalog_type"
 const AuditLogTargetV2TypeEnum.CodeRepository = "code_repository"
 const AuditLogTargetV2TypeEnum.ConnectorConfig = "connector_config"
+const AuditLogTargetV2TypeEnum.CreditTermsAcceptance = "credit_terms_acceptance"
 const AuditLogTargetV2TypeEnum.CustomField = "custom_field"
 const AuditLogTargetV2TypeEnum.DebriefInviteRule = "debrief_invite_rule"
 const AuditLogTargetV2TypeEnum.Escalation = "escalation"
@@ -6133,6 +6137,7 @@ const IdentityV1RolesEnum.PayReportsViewer = "pay_reports_viewer"
 const IdentityV1RolesEnum.PoliciesViewer = "policies_viewer"
 const IdentityV1RolesEnum.PolicyFindingsManage = "policy_findings_manage"
 const IdentityV1RolesEnum.PostIncidentFlowOptOut = "post_incident_flow_opt_out"
+const IdentityV1RolesEnum.PostIncidentTasksEditor = "post_incident_tasks_editor"
 const IdentityV1RolesEnum.PostmortemsManage = "postmortems_manage"
 const IdentityV1RolesEnum.PrivateEscalationWorkflowsEditor = "private_escalation_workflows_editor"
 const IdentityV1RolesEnum.PrivatePoliciesEditor = "private_policies_editor"
@@ -11392,6 +11397,18 @@ function AuditLogCodeRepositoryAccessedMetadataV2ToJSONTyped #0
 function AuditLogCodeRepositoryAccessedMetadataV2ToJSONTyped #0?
 function AuditLogCodeRepositoryAccessedMetadataV2ToJSONTyped #1
 function AuditLogCodeRepositoryAccessedMetadataV2ToJSONTyped #1?
+function AuditLogCreditTermsAcceptedMetadataV2FromJSON
+function AuditLogCreditTermsAcceptedMetadataV2FromJSON #0
+function AuditLogCreditTermsAcceptedMetadataV2FromJSONTyped
+function AuditLogCreditTermsAcceptedMetadataV2FromJSONTyped #0
+function AuditLogCreditTermsAcceptedMetadataV2FromJSONTyped #1
+function AuditLogCreditTermsAcceptedMetadataV2ToJSON
+function AuditLogCreditTermsAcceptedMetadataV2ToJSON #0
+function AuditLogCreditTermsAcceptedMetadataV2ToJSONTyped
+function AuditLogCreditTermsAcceptedMetadataV2ToJSONTyped #0
+function AuditLogCreditTermsAcceptedMetadataV2ToJSONTyped #0?
+function AuditLogCreditTermsAcceptedMetadataV2ToJSONTyped #1
+function AuditLogCreditTermsAcceptedMetadataV2ToJSONTyped #1?
 function AuditLogEmailOtpLoginSettingUpdatedMetadataV2FromJSON
 function AuditLogEmailOtpLoginSettingUpdatedMetadataV2FromJSON #0
 function AuditLogEmailOtpLoginSettingUpdatedMetadataV2FromJSONTyped
@@ -13204,6 +13221,18 @@ function AuditLogsConnectorConfigUpdatedV2ToJSONTyped #0
 function AuditLogsConnectorConfigUpdatedV2ToJSONTyped #0?
 function AuditLogsConnectorConfigUpdatedV2ToJSONTyped #1
 function AuditLogsConnectorConfigUpdatedV2ToJSONTyped #1?
+function AuditLogsCreditTermsAcceptedV1FromJSON
+function AuditLogsCreditTermsAcceptedV1FromJSON #0
+function AuditLogsCreditTermsAcceptedV1FromJSONTyped
+function AuditLogsCreditTermsAcceptedV1FromJSONTyped #0
+function AuditLogsCreditTermsAcceptedV1FromJSONTyped #1
+function AuditLogsCreditTermsAcceptedV1ToJSON
+function AuditLogsCreditTermsAcceptedV1ToJSON #0
+function AuditLogsCreditTermsAcceptedV1ToJSONTyped
+function AuditLogsCreditTermsAcceptedV1ToJSONTyped #0
+function AuditLogsCreditTermsAcceptedV1ToJSONTyped #0?
+function AuditLogsCreditTermsAcceptedV1ToJSONTyped #1
+function AuditLogsCreditTermsAcceptedV1ToJSONTyped #1?
 function AuditLogsCustomFieldCreatedV1FromJSON
 function AuditLogsCustomFieldCreatedV1FromJSON #0
 function AuditLogsCustomFieldCreatedV1FromJSONTyped
@@ -28733,6 +28762,8 @@ function instanceOfAuditLogCatalogAttributeUpdatedMetadataV2V2
 function instanceOfAuditLogCatalogAttributeUpdatedMetadataV2V2 #0
 function instanceOfAuditLogCodeRepositoryAccessedMetadataV2
 function instanceOfAuditLogCodeRepositoryAccessedMetadataV2 #0
+function instanceOfAuditLogCreditTermsAcceptedMetadataV2
+function instanceOfAuditLogCreditTermsAcceptedMetadataV2 #0
 function instanceOfAuditLogEmailOtpLoginSettingUpdatedMetadataV2
 function instanceOfAuditLogEmailOtpLoginSettingUpdatedMetadataV2 #0
 function instanceOfAuditLogEntryContextV2
@@ -29035,6 +29066,8 @@ function instanceOfAuditLogsConnectorConfigUpdatedV1
 function instanceOfAuditLogsConnectorConfigUpdatedV1 #0
 function instanceOfAuditLogsConnectorConfigUpdatedV2
 function instanceOfAuditLogsConnectorConfigUpdatedV2 #0
+function instanceOfAuditLogsCreditTermsAcceptedV1
+function instanceOfAuditLogsCreditTermsAcceptedV1 #0
 function instanceOfAuditLogsCustomFieldCreatedV1
 function instanceOfAuditLogsCustomFieldCreatedV1 #0
 function instanceOfAuditLogsCustomFieldCreatedV2
@@ -32856,6 +32889,10 @@ interface AuditLogCodeRepositoryAccessedMetadataV2.investigation_id?
 interface AuditLogCodeRepositoryAccessedMetadataV2.revision_sha
 interface AuditLogCodeRepositoryAccessedMetadataV2.run_type
 interface AuditLogCodeRepositoryAccessedMetadataV2.user_id?
+interface AuditLogCreditTermsAcceptedMetadataV2
+interface AuditLogCreditTermsAcceptedMetadataV2.accepted_by_user_id
+interface AuditLogCreditTermsAcceptedMetadataV2.on_demand_rate
+interface AuditLogCreditTermsAcceptedMetadataV2.terms_version
 interface AuditLogEmailOtpLoginSettingUpdatedMetadataV2
 interface AuditLogEmailOtpLoginSettingUpdatedMetadataV2.enabled?
 interface AuditLogEntryContextV2
@@ -33830,6 +33867,14 @@ interface AuditLogsConnectorConfigUpdatedV2.context
 interface AuditLogsConnectorConfigUpdatedV2.occurred_at
 interface AuditLogsConnectorConfigUpdatedV2.targets
 interface AuditLogsConnectorConfigUpdatedV2.version
+interface AuditLogsCreditTermsAcceptedV1
+interface AuditLogsCreditTermsAcceptedV1.action
+interface AuditLogsCreditTermsAcceptedV1.actor
+interface AuditLogsCreditTermsAcceptedV1.context
+interface AuditLogsCreditTermsAcceptedV1.metadata
+interface AuditLogsCreditTermsAcceptedV1.occurred_at
+interface AuditLogsCreditTermsAcceptedV1.targets
+interface AuditLogsCreditTermsAcceptedV1.version
 interface AuditLogsCustomFieldCreatedV1
 interface AuditLogsCustomFieldCreatedV1.action
 interface AuditLogsCustomFieldCreatedV1.actor

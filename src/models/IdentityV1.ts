@@ -107,6 +107,7 @@ export const IdentityV1RolesEnum = {
     AccessControlManage: 'access_control_manage',
     AuditLogsViewer: 'audit_logs_viewer',
     IncidentAlertsLink: 'incident_alerts_link',
+    PostIncidentTasksEditor: 'post_incident_tasks_editor',
 } as const;
 export type IdentityV1RolesEnum = typeof IdentityV1RolesEnum[keyof typeof IdentityV1RolesEnum];
 
