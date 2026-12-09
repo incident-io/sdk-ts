@@ -27,10 +27,6 @@ export interface AuditLogCreditTermsAcceptedMetadataV2 {
      * The on-demand rate per credit shown when the terms were accepted
      */
     on_demand_rate: string;
-    /**
-     * The version of the online terms that was accepted
-     */
-    terms_version: string;
 }
 
 /**
@@ -39,7 +35,6 @@ export interface AuditLogCreditTermsAcceptedMetadataV2 {
 export function instanceOfAuditLogCreditTermsAcceptedMetadataV2(value: object): value is AuditLogCreditTermsAcceptedMetadataV2 {
     if (!('accepted_by_user_id' in value) || value['accepted_by_user_id'] === undefined) return false;
     if (!('on_demand_rate' in value) || value['on_demand_rate'] === undefined) return false;
-    if (!('terms_version' in value) || value['terms_version'] === undefined) return false;
     return true;
 }
 
@@ -55,7 +50,6 @@ export function AuditLogCreditTermsAcceptedMetadataV2FromJSONTyped(json: any, ig
         
         'accepted_by_user_id': json['accepted_by_user_id'],
         'on_demand_rate': json['on_demand_rate'],
-        'terms_version': json['terms_version'],
     };
 }
 
@@ -72,7 +66,6 @@ export function AuditLogCreditTermsAcceptedMetadataV2ToJSONTyped(value?: AuditLo
         
         'accepted_by_user_id': value['accepted_by_user_id'],
         'on_demand_rate': value['on_demand_rate'],
-        'terms_version': value['terms_version'],
     };
 }
 
