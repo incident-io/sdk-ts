@@ -1625,6 +1625,7 @@ export * from './WeekdayIntervalV2.js';
 export * from './WeekdayIntervalV3.js';
 export * from './WorkflowActorV2.js';
 export * from './WorkflowDelayV2.js';
+export * from './WorkflowFailureNotificationConfigV2.js';
 export * from './WorkflowFormFieldPayloadV2.js';
 export * from './WorkflowFormFieldV2.js';
 export * from './WorkflowRunSlimV2.js';

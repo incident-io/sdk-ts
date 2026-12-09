@@ -41,6 +41,13 @@ import {
     WorkflowDelayV2ToJSON,
     WorkflowDelayV2ToJSONTyped,
 } from './WorkflowDelayV2.js';
+import type { WorkflowFailureNotificationConfigV2 } from './WorkflowFailureNotificationConfigV2.js';
+import {
+    WorkflowFailureNotificationConfigV2FromJSON,
+    WorkflowFailureNotificationConfigV2FromJSONTyped,
+    WorkflowFailureNotificationConfigV2ToJSON,
+    WorkflowFailureNotificationConfigV2ToJSONTyped,
+} from './WorkflowFailureNotificationConfigV2.js';
 import type { ConditionGroupPayloadV2 } from './ConditionGroupPayloadV2.js';
 import {
     ConditionGroupPayloadV2FromJSON,
@@ -79,6 +86,10 @@ export interface WorkflowsUpdateWorkflowPayloadV2 {
      * The expressions to use in the workflow
      */
     expressions: Array<ExpressionPayloadV2>;
+    /**
+     * 
+     */
+    failure_notification_config?: WorkflowFailureNotificationConfigV2;
     /**
      * Folder to display the workflow in
      */
@@ -219,6 +230,7 @@ export function WorkflowsUpdateWorkflowPayloadV2FromJSONTyped(json: any, ignoreD
         'continue_on_step_error': json['continue_on_step_error'],
         'delay': json['delay'] == null ? undefined : WorkflowDelayV2FromJSON(json['delay']),
         'expressions': ((json['expressions'] as Array<any>).map(ExpressionPayloadV2FromJSON)),
+        'failure_notification_config': json['failure_notification_config'] == null ? undefined : WorkflowFailureNotificationConfigV2FromJSON(json['failure_notification_config']),
         'folder': json['folder'] == null ? undefined : json['folder'],
         'form_fields': json['form_fields'] == null ? undefined : ((json['form_fields'] as Array<any>).map(WorkflowFormFieldPayloadV2FromJSON)),
         'include_private_escalations': json['include_private_escalations'] == null ? undefined : json['include_private_escalations'],
@@ -253,6 +265,7 @@ export function WorkflowsUpdateWorkflowPayloadV2ToJSONTyped(value?: WorkflowsUpd
         'continue_on_step_error': value['continue_on_step_error'],
         'delay': WorkflowDelayV2ToJSON(value['delay']),
         'expressions': ((value['expressions'] as Array<any>).map(ExpressionPayloadV2ToJSON)),
+        'failure_notification_config': WorkflowFailureNotificationConfigV2ToJSON(value['failure_notification_config']),
         'folder': value['folder'],
         'form_fields': value['form_fields'] == null ? undefined : ((value['form_fields'] as Array<any>).map(WorkflowFormFieldPayloadV2ToJSON)),
         'include_private_escalations': value['include_private_escalations'],

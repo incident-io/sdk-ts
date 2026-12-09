@@ -98,6 +98,7 @@ export const APIKeysUpdatePayloadV1RoleNamesEnum = {
     UsersViewer: 'users_viewer',
     AccessControlManage: 'access_control_manage',
     AuditLogsViewer: 'audit_logs_viewer',
+    IncidentAlertsLink: 'incident_alerts_link',
 } as const;
 export type APIKeysUpdatePayloadV1RoleNamesEnum = typeof APIKeysUpdatePayloadV1RoleNamesEnum[keyof typeof APIKeysUpdatePayloadV1RoleNamesEnum];
 

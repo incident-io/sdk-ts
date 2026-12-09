@@ -4254,6 +4254,7 @@ const APIKeyRoleV1NameEnum.EscalationCreator = "escalation_creator"
 const APIKeyRoleV1NameEnum.GlobalAccess = "global_access"
 const APIKeyRoleV1NameEnum.GlossaryEntriesManage = "glossary_entries_manage"
 const APIKeyRoleV1NameEnum.HeartbeatsPing = "heartbeats_ping"
+const APIKeyRoleV1NameEnum.IncidentAlertsLink = "incident_alerts_link"
 const APIKeyRoleV1NameEnum.IncidentCreator = "incident_creator"
 const APIKeyRoleV1NameEnum.IncidentEditor = "incident_editor"
 const APIKeyRoleV1NameEnum.IncidentMembershipsEditor = "incident_memberships_editor"
@@ -4322,6 +4323,7 @@ const APIKeysCreatePayloadV1RoleNamesEnum.EscalationCreator = "escalation_creato
 const APIKeysCreatePayloadV1RoleNamesEnum.GlobalAccess = "global_access"
 const APIKeysCreatePayloadV1RoleNamesEnum.GlossaryEntriesManage = "glossary_entries_manage"
 const APIKeysCreatePayloadV1RoleNamesEnum.HeartbeatsPing = "heartbeats_ping"
+const APIKeysCreatePayloadV1RoleNamesEnum.IncidentAlertsLink = "incident_alerts_link"
 const APIKeysCreatePayloadV1RoleNamesEnum.IncidentCreator = "incident_creator"
 const APIKeysCreatePayloadV1RoleNamesEnum.IncidentEditor = "incident_editor"
 const APIKeysCreatePayloadV1RoleNamesEnum.IncidentMembershipsEditor = "incident_memberships_editor"
@@ -4390,6 +4392,7 @@ const APIKeysUpdatePayloadV1RoleNamesEnum.EscalationCreator = "escalation_creato
 const APIKeysUpdatePayloadV1RoleNamesEnum.GlobalAccess = "global_access"
 const APIKeysUpdatePayloadV1RoleNamesEnum.GlossaryEntriesManage = "glossary_entries_manage"
 const APIKeysUpdatePayloadV1RoleNamesEnum.HeartbeatsPing = "heartbeats_ping"
+const APIKeysUpdatePayloadV1RoleNamesEnum.IncidentAlertsLink = "incident_alerts_link"
 const APIKeysUpdatePayloadV1RoleNamesEnum.IncidentCreator = "incident_creator"
 const APIKeysUpdatePayloadV1RoleNamesEnum.IncidentEditor = "incident_editor"
 const APIKeysUpdatePayloadV1RoleNamesEnum.IncidentMembershipsEditor = "incident_memberships_editor"
@@ -6110,6 +6113,7 @@ const IdentityV1RolesEnum.EscalationCreator = "escalation_creator"
 const IdentityV1RolesEnum.GlobalAccess = "global_access"
 const IdentityV1RolesEnum.GlossaryEntriesManage = "glossary_entries_manage"
 const IdentityV1RolesEnum.HeartbeatsPing = "heartbeats_ping"
+const IdentityV1RolesEnum.IncidentAlertsLink = "incident_alerts_link"
 const IdentityV1RolesEnum.IncidentCreator = "incident_creator"
 const IdentityV1RolesEnum.IncidentEditor = "incident_editor"
 const IdentityV1RolesEnum.IncidentMembershipsEditor = "incident_memberships_editor"
@@ -28044,6 +28048,18 @@ function WorkflowDelayV2ToJSONTyped #0
 function WorkflowDelayV2ToJSONTyped #0?
 function WorkflowDelayV2ToJSONTyped #1
 function WorkflowDelayV2ToJSONTyped #1?
+function WorkflowFailureNotificationConfigV2FromJSON
+function WorkflowFailureNotificationConfigV2FromJSON #0
+function WorkflowFailureNotificationConfigV2FromJSONTyped
+function WorkflowFailureNotificationConfigV2FromJSONTyped #0
+function WorkflowFailureNotificationConfigV2FromJSONTyped #1
+function WorkflowFailureNotificationConfigV2ToJSON
+function WorkflowFailureNotificationConfigV2ToJSON #0
+function WorkflowFailureNotificationConfigV2ToJSONTyped
+function WorkflowFailureNotificationConfigV2ToJSONTyped #0
+function WorkflowFailureNotificationConfigV2ToJSONTyped #0?
+function WorkflowFailureNotificationConfigV2ToJSONTyped #1
+function WorkflowFailureNotificationConfigV2ToJSONTyped #1?
 function WorkflowFormFieldPayloadV2FromJSON
 function WorkflowFormFieldPayloadV2FromJSON #0
 function WorkflowFormFieldPayloadV2FromJSONTyped
@@ -31493,6 +31509,8 @@ function instanceOfWorkflowActorV2
 function instanceOfWorkflowActorV2 #0
 function instanceOfWorkflowDelayV2
 function instanceOfWorkflowDelayV2 #0
+function instanceOfWorkflowFailureNotificationConfigV2
+function instanceOfWorkflowFailureNotificationConfigV2 #0
 function instanceOfWorkflowFormFieldPayloadV2
 function instanceOfWorkflowFormFieldPayloadV2 #0
 function instanceOfWorkflowFormFieldV2
@@ -41349,6 +41367,11 @@ interface WorkflowActorV2.name
 interface WorkflowDelayV2
 interface WorkflowDelayV2.conditions_apply_over_delay
 interface WorkflowDelayV2.for_seconds
+interface WorkflowFailureNotificationConfigV2
+interface WorkflowFailureNotificationConfigV2.chat_channel_ids?
+interface WorkflowFailureNotificationConfigV2.email_addresses?
+interface WorkflowFailureNotificationConfigV2.notify_admins_and_owners?
+interface WorkflowFailureNotificationConfigV2.use_organization_defaults
 interface WorkflowFormFieldPayloadV2
 interface WorkflowFormFieldPayloadV2.array?
 interface WorkflowFormFieldPayloadV2.description?
@@ -41436,6 +41459,7 @@ interface WorkflowV2.condition_groups
 interface WorkflowV2.continue_on_step_error
 interface WorkflowV2.delay?
 interface WorkflowV2.expressions
+interface WorkflowV2.failure_notification_config
 interface WorkflowV2.folder?
 interface WorkflowV2.form_fields?
 interface WorkflowV2.id
@@ -41460,6 +41484,7 @@ interface WorkflowsCreateWorkflowPayloadV2.condition_groups
 interface WorkflowsCreateWorkflowPayloadV2.continue_on_step_error
 interface WorkflowsCreateWorkflowPayloadV2.delay?
 interface WorkflowsCreateWorkflowPayloadV2.expressions
+interface WorkflowsCreateWorkflowPayloadV2.failure_notification_config?
 interface WorkflowsCreateWorkflowPayloadV2.folder?
 interface WorkflowsCreateWorkflowPayloadV2.form_fields?
 interface WorkflowsCreateWorkflowPayloadV2.include_private_escalations?
@@ -41489,6 +41514,7 @@ interface WorkflowsUpdateWorkflowPayloadV2.condition_groups
 interface WorkflowsUpdateWorkflowPayloadV2.continue_on_step_error
 interface WorkflowsUpdateWorkflowPayloadV2.delay?
 interface WorkflowsUpdateWorkflowPayloadV2.expressions
+interface WorkflowsUpdateWorkflowPayloadV2.failure_notification_config?
 interface WorkflowsUpdateWorkflowPayloadV2.folder?
 interface WorkflowsUpdateWorkflowPayloadV2.form_fields?
 interface WorkflowsUpdateWorkflowPayloadV2.include_private_escalations?

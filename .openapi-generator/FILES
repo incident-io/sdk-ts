@@ -1701,6 +1701,7 @@ src/models/WeekdayIntervalV2.ts
 src/models/WeekdayIntervalV3.ts
 src/models/WorkflowActorV2.ts
 src/models/WorkflowDelayV2.ts
+src/models/WorkflowFailureNotificationConfigV2.ts
 src/models/WorkflowFormFieldPayloadV2.ts
 src/models/WorkflowFormFieldV2.ts
 src/models/WorkflowRunSlimV2.ts
