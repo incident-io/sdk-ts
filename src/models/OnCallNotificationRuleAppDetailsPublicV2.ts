@@ -20,7 +20,7 @@ import { mapValues } from '../runtime.js';
  */
 export interface OnCallNotificationRuleAppDetailsPublicV2 {
     /**
-     * Controls the interruption level of push notifications. 'critical' bypasses Do Not Disturb, 'active' respects it.
+     * Push notification criticality: whether push notifications bypass Do Not Disturb. 'critical' bypasses it, 'active' respects it.
      */
     push_notification_criticality: OnCallNotificationRuleAppDetailsPublicV2PushNotificationCriticalityEnum;
 }
