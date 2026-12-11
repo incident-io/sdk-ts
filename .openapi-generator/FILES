@@ -378,6 +378,7 @@ src/models/AuditLogTwilioConnectionMetadataV2.ts
 src/models/AuditLogUserLoggedInMetadataV2.ts
 src/models/AuditLogUserRoleMembershipChangedMetadataV2.ts
 src/models/AuditLogUserSCIMGroupMappingChangedMetadataV2.ts
+src/models/AuditLogWorkflowChangedMetadataV2.ts
 src/models/AuditLogWorkflowTestedMetadataV2.ts
 src/models/AuditLogsAPIKeyCreatedV1.ts
 src/models/AuditLogsAPIKeyCreatedV2.ts
@@ -877,11 +878,13 @@ src/models/AuditLogsUserUpdatedV1.ts
 src/models/AuditLogsUserUpdatedV2.ts
 src/models/AuditLogsWorkflowCreatedV1.ts
 src/models/AuditLogsWorkflowCreatedV2.ts
+src/models/AuditLogsWorkflowCreatedV3.ts
 src/models/AuditLogsWorkflowDeletedV1.ts
 src/models/AuditLogsWorkflowDeletedV2.ts
 src/models/AuditLogsWorkflowTestedV1.ts
 src/models/AuditLogsWorkflowUpdatedV1.ts
 src/models/AuditLogsWorkflowUpdatedV2.ts
+src/models/AuditLogsWorkflowUpdatedV3.ts
 src/models/CallRouteAllowedCallerV2.ts
 src/models/CallRouteOptionV2.ts
 src/models/CallRouteOptionV3.ts
