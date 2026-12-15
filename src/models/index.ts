@@ -294,6 +294,7 @@ export * from './AuditLogTelemetryDataSourceCallerIdentitySharingChangedMetadata
 export * from './AuditLogTelemetryDataSourcePassthroughChangedMetadataV2.js';
 export * from './AuditLogTelemetryDataSourceQueriedMetadataV2.js';
 export * from './AuditLogTelemetryDataSourceQueriedMetadataV2V2.js';
+export * from './AuditLogTelemetryDataSourceQueriedMetadataV3V2.js';
 export * from './AuditLogTelemetryDataSourceRequestedMetadataV2.js';
 export * from './AuditLogTelemetryDataSourceToolAccessChangedMetadataV2.js';
 export * from './AuditLogTelemetryDataSourceToolOverridesChangedMetadataV2.js';
@@ -762,6 +763,7 @@ export * from './AuditLogsTelemetryDataSourcePassthroughChangedV2.js';
 export * from './AuditLogsTelemetryDataSourceQueriedV1.js';
 export * from './AuditLogsTelemetryDataSourceQueriedV2.js';
 export * from './AuditLogsTelemetryDataSourceQueriedV3.js';
+export * from './AuditLogsTelemetryDataSourceQueriedV4.js';
 export * from './AuditLogsTelemetryDataSourceRequestedV1.js';
 export * from './AuditLogsTelemetryDataSourceRequestedV2.js';
 export * from './AuditLogsTelemetryDataSourceToolAccessChangedV1.js';
