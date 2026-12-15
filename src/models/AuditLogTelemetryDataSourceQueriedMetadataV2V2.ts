@@ -20,7 +20,7 @@ import { mapValues } from '../runtime.js';
  */
 export interface AuditLogTelemetryDataSourceQueriedMetadataV2V2 {
     /**
-     * The data source's access mode at query time (default, restricted)
+     * Deprecated: always default. Access grants decide who can query a data source.
      */
     access_mode: string;
     /**

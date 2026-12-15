@@ -1295,6 +1295,16 @@ class CatalogV3Api.catalogV3BulkUpdateEntriesRaw #1
 class CatalogV3Api.catalogV3BulkUpdateEntriesRaw #1?
 class CatalogV3Api.catalogV3BulkUpdateEntriesRequestOpts
 class CatalogV3Api.catalogV3BulkUpdateEntriesRequestOpts #0
+class CatalogV3Api.catalogV3BulkUpsertEntries
+class CatalogV3Api.catalogV3BulkUpsertEntries #0
+class CatalogV3Api.catalogV3BulkUpsertEntries #1
+class CatalogV3Api.catalogV3BulkUpsertEntries #1?
+class CatalogV3Api.catalogV3BulkUpsertEntriesRaw
+class CatalogV3Api.catalogV3BulkUpsertEntriesRaw #0
+class CatalogV3Api.catalogV3BulkUpsertEntriesRaw #1
+class CatalogV3Api.catalogV3BulkUpsertEntriesRaw #1?
+class CatalogV3Api.catalogV3BulkUpsertEntriesRequestOpts
+class CatalogV3Api.catalogV3BulkUpsertEntriesRequestOpts #0
 class CatalogV3Api.catalogV3CreateEntry
 class CatalogV3Api.catalogV3CreateEntry #0
 class CatalogV3Api.catalogV3CreateEntry #1
@@ -18269,6 +18279,18 @@ function AuditLogsWorkflowUpdatedV3ToJSONTyped #0
 function AuditLogsWorkflowUpdatedV3ToJSONTyped #0?
 function AuditLogsWorkflowUpdatedV3ToJSONTyped #1
 function AuditLogsWorkflowUpdatedV3ToJSONTyped #1?
+function BulkUpsertEntryPayloadV3FromJSON
+function BulkUpsertEntryPayloadV3FromJSON #0
+function BulkUpsertEntryPayloadV3FromJSONTyped
+function BulkUpsertEntryPayloadV3FromJSONTyped #0
+function BulkUpsertEntryPayloadV3FromJSONTyped #1
+function BulkUpsertEntryPayloadV3ToJSON
+function BulkUpsertEntryPayloadV3ToJSON #0
+function BulkUpsertEntryPayloadV3ToJSONTyped
+function BulkUpsertEntryPayloadV3ToJSONTyped #0
+function BulkUpsertEntryPayloadV3ToJSONTyped #0?
+function BulkUpsertEntryPayloadV3ToJSONTyped #1
+function BulkUpsertEntryPayloadV3ToJSONTyped #1?
 function CallRouteAllowedCallerV2FromJSON
 function CallRouteAllowedCallerV2FromJSON #0
 function CallRouteAllowedCallerV2FromJSONTyped
@@ -18893,6 +18915,18 @@ function CatalogBulkUpdateEntriesPayloadV3ToJSONTyped #0
 function CatalogBulkUpdateEntriesPayloadV3ToJSONTyped #0?
 function CatalogBulkUpdateEntriesPayloadV3ToJSONTyped #1
 function CatalogBulkUpdateEntriesPayloadV3ToJSONTyped #1?
+function CatalogBulkUpsertEntriesPayloadV3FromJSON
+function CatalogBulkUpsertEntriesPayloadV3FromJSON #0
+function CatalogBulkUpsertEntriesPayloadV3FromJSONTyped
+function CatalogBulkUpsertEntriesPayloadV3FromJSONTyped #0
+function CatalogBulkUpsertEntriesPayloadV3FromJSONTyped #1
+function CatalogBulkUpsertEntriesPayloadV3ToJSON
+function CatalogBulkUpsertEntriesPayloadV3ToJSON #0
+function CatalogBulkUpsertEntriesPayloadV3ToJSONTyped
+function CatalogBulkUpsertEntriesPayloadV3ToJSONTyped #0
+function CatalogBulkUpsertEntriesPayloadV3ToJSONTyped #0?
+function CatalogBulkUpsertEntriesPayloadV3ToJSONTyped #1
+function CatalogBulkUpsertEntriesPayloadV3ToJSONTyped #1?
 function CatalogCreateEntryPayloadV2FromJSON
 function CatalogCreateEntryPayloadV2FromJSON #0
 function CatalogCreateEntryPayloadV2FromJSONTyped
@@ -30022,6 +30056,8 @@ function instanceOfAuditLogsWorkflowUpdatedV2
 function instanceOfAuditLogsWorkflowUpdatedV2 #0
 function instanceOfAuditLogsWorkflowUpdatedV3
 function instanceOfAuditLogsWorkflowUpdatedV3 #0
+function instanceOfBulkUpsertEntryPayloadV3
+function instanceOfBulkUpsertEntryPayloadV3 #0
 function instanceOfCallRouteAllowedCallerV2
 function instanceOfCallRouteAllowedCallerV2 #0
 function instanceOfCallRouteOptionV2
@@ -30126,6 +30162,8 @@ function instanceOfCatalogBulkArchiveEntriesPayloadV3
 function instanceOfCatalogBulkArchiveEntriesPayloadV3 #0
 function instanceOfCatalogBulkUpdateEntriesPayloadV3
 function instanceOfCatalogBulkUpdateEntriesPayloadV3 #0
+function instanceOfCatalogBulkUpsertEntriesPayloadV3
+function instanceOfCatalogBulkUpsertEntriesPayloadV3 #0
 function instanceOfCatalogCreateEntryPayloadV2
 function instanceOfCatalogCreateEntryPayloadV2 #0
 function instanceOfCatalogCreateEntryPayloadV3
@@ -37066,6 +37104,12 @@ interface AuditLogsWorkflowUpdatedV3.metadata
 interface AuditLogsWorkflowUpdatedV3.occurred_at
 interface AuditLogsWorkflowUpdatedV3.targets
 interface AuditLogsWorkflowUpdatedV3.version
+interface BulkUpsertEntryPayloadV3
+interface BulkUpsertEntryPayloadV3.aliases?
+interface BulkUpsertEntryPayloadV3.attribute_values
+interface BulkUpsertEntryPayloadV3.external_id
+interface BulkUpsertEntryPayloadV3.name
+interface BulkUpsertEntryPayloadV3.rank?
 interface CallRouteAllowedCallerV2
 interface CallRouteAllowedCallerV2.id
 interface CallRouteAllowedCallerV2.name?
@@ -37342,6 +37386,9 @@ interface CatalogBulkUpdateEntriesPayloadV3
 interface CatalogBulkUpdateEntriesPayloadV3.catalog_type_id
 interface CatalogBulkUpdateEntriesPayloadV3.entries
 interface CatalogBulkUpdateEntriesPayloadV3.update_attributes?
+interface CatalogBulkUpsertEntriesPayloadV3
+interface CatalogBulkUpsertEntriesPayloadV3.catalog_type_id
+interface CatalogBulkUpsertEntriesPayloadV3.entries
 interface CatalogCreateEntryPayloadV2
 interface CatalogCreateEntryPayloadV2.aliases?
 interface CatalogCreateEntryPayloadV2.attribute_values
@@ -37661,6 +37708,8 @@ interface CatalogV3BulkArchiveEntriesRequest
 interface CatalogV3BulkArchiveEntriesRequest.body
 interface CatalogV3BulkUpdateEntriesRequest
 interface CatalogV3BulkUpdateEntriesRequest.body
+interface CatalogV3BulkUpsertEntriesRequest
+interface CatalogV3BulkUpsertEntriesRequest.body
 interface CatalogV3CreateEntryRequest
 interface CatalogV3CreateEntryRequest.body
 interface CatalogV3CreateTypeRequest

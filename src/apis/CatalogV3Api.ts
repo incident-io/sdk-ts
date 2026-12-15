@@ -24,6 +24,11 @@ import {
     CatalogBulkUpdateEntriesPayloadV3ToJSON,
 } from '../models/CatalogBulkUpdateEntriesPayloadV3.js';
 import {
+    type CatalogBulkUpsertEntriesPayloadV3,
+    CatalogBulkUpsertEntriesPayloadV3FromJSON,
+    CatalogBulkUpsertEntriesPayloadV3ToJSON,
+} from '../models/CatalogBulkUpsertEntriesPayloadV3.js';
+import {
     type CatalogCreateEntryPayloadV3,
     CatalogCreateEntryPayloadV3FromJSON,
     CatalogCreateEntryPayloadV3ToJSON,
@@ -116,6 +121,13 @@ export interface CatalogV3BulkUpdateEntriesRequest {
      * 
      */
     body: CatalogBulkUpdateEntriesPayloadV3;
+}
+
+export interface CatalogV3BulkUpsertEntriesRequest {
+    /**
+     * 
+     */
+    body: CatalogBulkUpsertEntriesPayloadV3;
 }
 
 export interface CatalogV3CreateEntryRequest {
@@ -351,6 +363,62 @@ export class CatalogV3Api extends runtime.BaseAPI {
      */
     async catalogV3BulkUpdateEntries(requestParameters: CatalogV3BulkUpdateEntriesRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<void> {
         await this.catalogV3BulkUpdateEntriesRaw(requestParameters, initOverrides);
+    }
+
+    /**
+     * Creates request options for catalogV3BulkUpsertEntries without sending the request
+     */
+    async catalogV3BulkUpsertEntriesRequestOpts(requestParameters: CatalogV3BulkUpsertEntriesRequest): Promise<runtime.RequestOpts> {
+        if (requestParameters['body'] == null) {
+            throw new runtime.RequiredError(
+                'body',
+                'Required parameter "body" was null or undefined when calling catalogV3BulkUpsertEntries().'
+            );
+        }
+
+        const queryParameters: any = {};
+
+        const headerParameters: runtime.HTTPHeaders = {};
+
+        headerParameters['Content-Type'] = 'application/json';
+
+        if (this.configuration && this.configuration.accessToken) {
+            const token = this.configuration.accessToken;
+            const tokenString = await token("BearerAuth", []);
+
+            if (tokenString) {
+                headerParameters["Authorization"] = `Bearer ${tokenString}`;
+            }
+        }
+
+        let urlPath = `/v3/catalog_entries/actions/bulk_upsert`;
+
+        return {
+            path: urlPath,
+            method: 'POST',
+            headers: headerParameters,
+            query: queryParameters,
+            body: CatalogBulkUpsertEntriesPayloadV3ToJSON(requestParameters['body']),
+        };
+    }
+
+    /**
+     * Create or update up to 250 entries of one catalog type in a single request, matching them to existing entries by external_id.  An entry whose external_id matches an existing entry of the type, including an archived one, updates that entry and unarchives it. Restoring an archived entry needs permission to set every attribute of the type, such as team membership. Any other entry is created. Updates replace the entry\'s name and attribute values, but keep its existing aliases and rank when you omit them. An entry that matches an existing entry and changes nothing is not written, so you can send entries that have not changed.  Either every entry is written, or none are. If any entry can\'t be written, for example because two entries share an external_id or it sets an attribute you can\'t change, the request fails with a validation error. When one entry causes the error, its field names that entry by its index, such as entries.3.name. An alias that is already used by another entry fails with the field entries.alias.
+     * BulkUpsertEntries Catalog V3
+     */
+    async catalogV3BulkUpsertEntriesRaw(requestParameters: CatalogV3BulkUpsertEntriesRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<void>> {
+        const requestOptions = await this.catalogV3BulkUpsertEntriesRequestOpts(requestParameters);
+        const response = await this.request(requestOptions, initOverrides);
+
+        return new runtime.VoidApiResponse(response);
+    }
+
+    /**
+     * Create or update up to 250 entries of one catalog type in a single request, matching them to existing entries by external_id.  An entry whose external_id matches an existing entry of the type, including an archived one, updates that entry and unarchives it. Restoring an archived entry needs permission to set every attribute of the type, such as team membership. Any other entry is created. Updates replace the entry\'s name and attribute values, but keep its existing aliases and rank when you omit them. An entry that matches an existing entry and changes nothing is not written, so you can send entries that have not changed.  Either every entry is written, or none are. If any entry can\'t be written, for example because two entries share an external_id or it sets an attribute you can\'t change, the request fails with a validation error. When one entry causes the error, its field names that entry by its index, such as entries.3.name. An alias that is already used by another entry fails with the field entries.alias.
+     * BulkUpsertEntries Catalog V3
+     */
+    async catalogV3BulkUpsertEntries(requestParameters: CatalogV3BulkUpsertEntriesRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<void> {
+        await this.catalogV3BulkUpsertEntriesRaw(requestParameters, initOverrides);
     }
 
     /**
