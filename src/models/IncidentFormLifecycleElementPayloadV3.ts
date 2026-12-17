@@ -118,6 +118,7 @@ export const IncidentFormLifecycleElementPayloadV3ElementTypeEnum = {
     SlackChannel: 'slack_channel',
     AnnounceRetroIncident: 'announce_retro_incident',
     EnterPostIncidentFlow: 'enter_post_incident_flow',
+    CreateRetroIncidentChannel: 'create_retro_incident_channel',
     InvestigationFeedback: 'investigation_feedback',
 } as const;
 export type IncidentFormLifecycleElementPayloadV3ElementTypeEnum = typeof IncidentFormLifecycleElementPayloadV3ElementTypeEnum[keyof typeof IncidentFormLifecycleElementPayloadV3ElementTypeEnum];

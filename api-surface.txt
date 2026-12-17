@@ -6302,6 +6302,7 @@ const IncidentDurationMetricWithValueV2StatusEnum.Success = "success"
 const IncidentDurationMetricWithValueV2StatusEnum.TimestampsMissing = "timestamps_missing"
 const IncidentFormLifecycleElementPayloadV3ElementTypeEnum
 const IncidentFormLifecycleElementPayloadV3ElementTypeEnum.AnnounceRetroIncident = "announce_retro_incident"
+const IncidentFormLifecycleElementPayloadV3ElementTypeEnum.CreateRetroIncidentChannel = "create_retro_incident_channel"
 const IncidentFormLifecycleElementPayloadV3ElementTypeEnum.CustomField = "custom_field"
 const IncidentFormLifecycleElementPayloadV3ElementTypeEnum.Divider = "divider"
 const IncidentFormLifecycleElementPayloadV3ElementTypeEnum.EnterPostIncidentFlow = "enter_post_incident_flow"
@@ -6326,6 +6327,7 @@ const IncidentFormLifecycleElementPayloadV3RequiredIfEnum.CheckEngineConfig = "c
 const IncidentFormLifecycleElementPayloadV3RequiredIfEnum.NeverRequire = "never_require"
 const IncidentFormLifecycleElementV3ElementTypeEnum
 const IncidentFormLifecycleElementV3ElementTypeEnum.AnnounceRetroIncident = "announce_retro_incident"
+const IncidentFormLifecycleElementV3ElementTypeEnum.CreateRetroIncidentChannel = "create_retro_incident_channel"
 const IncidentFormLifecycleElementV3ElementTypeEnum.CustomField = "custom_field"
 const IncidentFormLifecycleElementV3ElementTypeEnum.Divider = "divider"
 const IncidentFormLifecycleElementV3ElementTypeEnum.EnterPostIncidentFlow = "enter_post_incident_flow"
