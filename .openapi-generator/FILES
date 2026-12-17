@@ -308,6 +308,7 @@ src/models/AuditLogAccessGrantChangedMetadataV2.ts
 src/models/AuditLogAccessGrantSettingChangedMetadataV2.ts
 src/models/AuditLogActorMetadataV2.ts
 src/models/AuditLogActorV2.ts
+src/models/AuditLogAlertRuleChangedMetadataV2.ts
 src/models/AuditLogAnnouncementPostTemplateOwningTeamsMetadataV2.ts
 src/models/AuditLogAnnouncementRuleMetadataV2.ts
 src/models/AuditLogCatalogAttributeUpdatedMetadataV2.ts
@@ -422,8 +423,10 @@ src/models/AuditLogsAlertRouteDeletedV2.ts
 src/models/AuditLogsAlertRouteUpdatedV1.ts
 src/models/AuditLogsAlertRouteUpdatedV2.ts
 src/models/AuditLogsAlertRuleCreatedV1.ts
+src/models/AuditLogsAlertRuleCreatedV2.ts
 src/models/AuditLogsAlertRuleDeletedV1.ts
 src/models/AuditLogsAlertRuleUpdatedV1.ts
+src/models/AuditLogsAlertRuleUpdatedV2.ts
 src/models/AuditLogsAlertSchemaUpdatedV1.ts
 src/models/AuditLogsAlertSchemaUpdatedV2.ts
 src/models/AuditLogsAlertScrubbedV1.ts
