@@ -90,6 +90,7 @@ export const APIKeyRoleV1NameEnum = {
     PostIncidentTasksEditor: 'post_incident_tasks_editor',
     ReadConnectorToolsUse: 'read_connector_tools_use',
     ConnectorToolsUse: 'connector_tools_use',
+    CodeViewer: 'code_viewer',
 } as const;
 export type APIKeyRoleV1NameEnum = typeof APIKeyRoleV1NameEnum[keyof typeof APIKeyRoleV1NameEnum];
 

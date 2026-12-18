@@ -106,6 +106,7 @@ export const APIKeysCreatePayloadV1RoleNamesEnum = {
     PostIncidentTasksEditor: 'post_incident_tasks_editor',
     ReadConnectorToolsUse: 'read_connector_tools_use',
     ConnectorToolsUse: 'connector_tools_use',
+    CodeViewer: 'code_viewer',
 } as const;
 export type APIKeysCreatePayloadV1RoleNamesEnum = typeof APIKeysCreatePayloadV1RoleNamesEnum[keyof typeof APIKeysCreatePayloadV1RoleNamesEnum];
 

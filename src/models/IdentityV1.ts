@@ -110,6 +110,7 @@ export const IdentityV1RolesEnum = {
     PostIncidentTasksEditor: 'post_incident_tasks_editor',
     ReadConnectorToolsUse: 'read_connector_tools_use',
     ConnectorToolsUse: 'connector_tools_use',
+    CodeViewer: 'code_viewer',
 } as const;
 export type IdentityV1RolesEnum = typeof IdentityV1RolesEnum[keyof typeof IdentityV1RolesEnum];
 
