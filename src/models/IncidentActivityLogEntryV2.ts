@@ -118,6 +118,7 @@ export const IncidentActivityLogEntryV2TypeEnum = {
     IncidentCallParticipantsUpdated: 'incident_call_participants_updated',
     MicrosoftTeamsMessage: 'microsoft_teams_message',
     MicrosoftTeamsAnnouncementReply: 'microsoft_teams_announcement_reply',
+    SlackDeclareThreadMessage: 'slack_declare_thread_message',
     IncidentCallTranscriptMessage: 'incident_call_transcript_message',
     IncidentCallTranscriptSummaryGenerated: 'incident_call_transcript_summary_generated',
     IncidentCallTranscriptKeyMomentGenerated: 'incident_call_transcript_key_moment_generated',
