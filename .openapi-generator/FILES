@@ -326,6 +326,7 @@ src/models/AuditLogExtensionPluginCreatedMetadataV2.ts
 src/models/AuditLogExtensionPluginUpdatedMetadataV2.ts
 src/models/AuditLogHrisTimeOffPolicyUpdatedMetadataV2.ts
 src/models/AuditLogIPAllowlistUpdatedMetadataV2.ts
+src/models/AuditLogImpersonationOptOutSettingUpdatedMetadataV2.ts
 src/models/AuditLogIncidentSummaryConfigUpdatedMetadataV2.ts
 src/models/AuditLogIncidentTypeDefaultTeamsMetadataV2.ts
 src/models/AuditLogIncidentUpdateConfigUpdatedMetadataV2.ts
@@ -545,6 +546,7 @@ src/models/AuditLogsHrisTimeOffPolicyUpdatedV1.ts
 src/models/AuditLogsHrisTimeOffPolicyUpdatedV2.ts
 src/models/AuditLogsIPAllowlistUpdatedV1.ts
 src/models/AuditLogsIPAllowlistUpdatedV2.ts
+src/models/AuditLogsImpersonationOptOutSettingUpdatedV1.ts
 src/models/AuditLogsIncidentCallSettingUpdatedV1.ts
 src/models/AuditLogsIncidentCallSettingUpdatedV2.ts
 src/models/AuditLogsIncidentCallTranscriptionSessionDeletedV1.ts
