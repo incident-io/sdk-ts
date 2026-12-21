@@ -362,6 +362,7 @@ src/models/AuditLogSCIMGroupSeatMappingChangedMetadataV2.ts
 src/models/AuditLogScheduleOverrideMetadataV2.ts
 src/models/AuditLogStatusPageApprovalRuleUpdatedMetadataV2.ts
 src/models/AuditLogStatusPageApprovalRuleUpdatedMetadataV2V2.ts
+src/models/AuditLogStatusPageApprovalRuleUpdatedMetadataV3V2.ts
 src/models/AuditLogStatusPageIncidentUpdateApprovalBypassedMetadataV2.ts
 src/models/AuditLogTargetV2.ts
 src/models/AuditLogTelemetryDataSourceAccessInheritanceChangedMetadataV2.ts
@@ -798,6 +799,7 @@ src/models/AuditLogsSeverityUpdatedV1.ts
 src/models/AuditLogsSeverityUpdatedV2.ts
 src/models/AuditLogsStatusPageApprovalRuleUpdatedV1.ts
 src/models/AuditLogsStatusPageApprovalRuleUpdatedV2.ts
+src/models/AuditLogsStatusPageApprovalRuleUpdatedV3.ts
 src/models/AuditLogsStatusPageCreatedV1.ts
 src/models/AuditLogsStatusPageCreatedV2.ts
 src/models/AuditLogsStatusPageDeletedV1.ts
