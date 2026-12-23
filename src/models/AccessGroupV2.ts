@@ -15,10 +15,10 @@
 import { mapValues } from '../runtime.js';
 /**
  * An access group is a named group of users. Access grants give a group its
- * privileges, and every member of the group gets them.
+ * permissions, and every member of the group gets them.
  * 
  * Every organisation has base groups (Owner, Admin and Standard), which can be listed and
- * granted privileges but not changed or deleted. Membership is managed in the dashboard or
+ * granted permissions but not changed or deleted. Membership is managed in the dashboard or
  * through SCIM, not through this API.
  * @export
  * @interface AccessGroupV2
