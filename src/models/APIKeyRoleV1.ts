@@ -85,6 +85,8 @@ export const APIKeyRoleV1NameEnum = {
     UserSessionsRevoke: 'user_sessions_revoke',
     UsersViewer: 'users_viewer',
     AccessControlManage: 'access_control_manage',
+    AccessGroupsManage: 'access_groups_manage',
+    AccessGrantsManage: 'access_grants_manage',
     AuditLogsViewer: 'audit_logs_viewer',
     IncidentAlertsLink: 'incident_alerts_link',
     PostIncidentTasksEditor: 'post_incident_tasks_editor',
