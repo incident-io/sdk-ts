@@ -332,6 +332,7 @@ src/models/AuditLogIncidentTypeDefaultTeamsMetadataV2.ts
 src/models/AuditLogIncidentUpdateConfigUpdatedMetadataV2.ts
 src/models/AuditLogIntegrationUpdatedMetadataV2.ts
 src/models/AuditLogInvestigationConfigUpdatedMetadataV2.ts
+src/models/AuditLogInvestigationConfigUpdatedMetadataV3V2.ts
 src/models/AuditLogInvestigationTriggerMetadataV2.ts
 src/models/AuditLogMicrosoftEntraTenantLinkedMetadataV2.ts
 src/models/AuditLogMicrosoftEntraTenantUnlinkedMetadataV2.ts
@@ -615,6 +616,7 @@ src/models/AuditLogsInternalStatusPageUpdatedV1.ts
 src/models/AuditLogsInternalStatusPageUpdatedV2.ts
 src/models/AuditLogsInvestigationConfigUpdatedV1.ts
 src/models/AuditLogsInvestigationConfigUpdatedV2.ts
+src/models/AuditLogsInvestigationConfigUpdatedV3.ts
 src/models/AuditLogsInvestigationTriggerCreatedV1.ts
 src/models/AuditLogsInvestigationTriggerCreatedV2.ts
 src/models/AuditLogsInvestigationTriggerDeletedV1.ts
