@@ -36,6 +36,10 @@ export interface StatusPagesCreateStatusPageIncidentPayloadV2 {
      */
     idempotency_key: string;
     /**
+     * ID of an incident to link to this status page incident.
+     */
+    incident_id?: string;
+    /**
      * Current status for this status page incident
      */
     incident_status: StatusPagesCreateStatusPageIncidentPayloadV2IncidentStatusEnum;
@@ -95,6 +99,7 @@ export function StatusPagesCreateStatusPageIncidentPayloadV2FromJSONTyped(json: 
         
         'component_statuses': json['component_statuses'] == null ? undefined : ((json['component_statuses'] as Array<any>).map(StatusPageIncidentAffectedComponentV2FromJSON)),
         'idempotency_key': json['idempotency_key'],
+        'incident_id': json['incident_id'] == null ? undefined : json['incident_id'],
         'incident_status': json['incident_status'],
         'message': json['message'],
         'name': json['name'],
@@ -116,6 +121,7 @@ export function StatusPagesCreateStatusPageIncidentPayloadV2ToJSONTyped(value?: 
         
         'component_statuses': value['component_statuses'] == null ? undefined : ((value['component_statuses'] as Array<any>).map(StatusPageIncidentAffectedComponentV2ToJSON)),
         'idempotency_key': value['idempotency_key'],
+        'incident_id': value['incident_id'],
         'incident_status': value['incident_status'],
         'message': value['message'],
         'name': value['name'],
