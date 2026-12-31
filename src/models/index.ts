@@ -1547,6 +1547,8 @@ export * from './StatusPagesCreateStatusPageMaintenanceUpdatePayloadV2.js';
 export * from './StatusPagesCreateStatusPageMaintenanceUpdateResultV2.js';
 export * from './StatusPagesCreateStatusPageRetrospectiveIncidentPayloadV2.js';
 export * from './StatusPagesCreateStatusPageRetrospectiveIncidentResultV2.js';
+export * from './StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2.js';
+export * from './StatusPagesLinkIncidentsToStatusPageIncidentResultV2.js';
 export * from './StatusPagesListResponseIncidentsResultV1.js';
 export * from './StatusPagesListStatusPageIncidentsResultV2.js';
 export * from './StatusPagesListStatusPageMaintenancesResultV2.js';

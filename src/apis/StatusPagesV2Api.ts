@@ -69,6 +69,16 @@ import {
     StatusPagesCreateStatusPageRetrospectiveIncidentResultV2ToJSON,
 } from '../models/StatusPagesCreateStatusPageRetrospectiveIncidentResultV2.js';
 import {
+    type StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2,
+    StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2FromJSON,
+    StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2ToJSON,
+} from '../models/StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2.js';
+import {
+    type StatusPagesLinkIncidentsToStatusPageIncidentResultV2,
+    StatusPagesLinkIncidentsToStatusPageIncidentResultV2FromJSON,
+    StatusPagesLinkIncidentsToStatusPageIncidentResultV2ToJSON,
+} from '../models/StatusPagesLinkIncidentsToStatusPageIncidentResultV2.js';
+import {
     type StatusPagesListStatusPageIncidentsResultV2,
     StatusPagesListStatusPageIncidentsResultV2FromJSON,
     StatusPagesListStatusPageIncidentsResultV2ToJSON,
@@ -174,6 +184,17 @@ export interface StatusPagesV2DeleteStatusPageMaintenanceRequest {
      * ID of the status page maintenance window
      */
     status_page_maintenance_id: string;
+}
+
+export interface StatusPagesV2LinkIncidentsToStatusPageIncidentRequest {
+    /**
+     * ID of the status page incident
+     */
+    status_page_incident_id: string;
+    /**
+     * 
+     */
+    body: StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2;
 }
 
 export interface StatusPagesV2ListStatusPageIncidentsRequest {
@@ -679,6 +700,71 @@ export class StatusPagesV2Api extends runtime.BaseAPI {
      */
     async statusPagesV2DeleteStatusPageMaintenance(requestParameters: StatusPagesV2DeleteStatusPageMaintenanceRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<void> {
         await this.statusPagesV2DeleteStatusPageMaintenanceRaw(requestParameters, initOverrides);
+    }
+
+    /**
+     * Creates request options for statusPagesV2LinkIncidentsToStatusPageIncident without sending the request
+     */
+    async statusPagesV2LinkIncidentsToStatusPageIncidentRequestOpts(requestParameters: StatusPagesV2LinkIncidentsToStatusPageIncidentRequest): Promise<runtime.RequestOpts> {
+        if (requestParameters['status_page_incident_id'] == null) {
+            throw new runtime.RequiredError(
+                'status_page_incident_id',
+                'Required parameter "status_page_incident_id" was null or undefined when calling statusPagesV2LinkIncidentsToStatusPageIncident().'
+            );
+        }
+
+        if (requestParameters['body'] == null) {
+            throw new runtime.RequiredError(
+                'body',
+                'Required parameter "body" was null or undefined when calling statusPagesV2LinkIncidentsToStatusPageIncident().'
+            );
+        }
+
+        const queryParameters: any = {};
+
+        const headerParameters: runtime.HTTPHeaders = {};
+
+        headerParameters['Content-Type'] = 'application/json';
+
+        if (this.configuration && this.configuration.accessToken) {
+            const token = this.configuration.accessToken;
+            const tokenString = await token("BearerAuth", []);
+
+            if (tokenString) {
+                headerParameters["Authorization"] = `Bearer ${tokenString}`;
+            }
+        }
+
+        let urlPath = `/v2/status_page_incidents/{status_page_incident_id}/actions/link_incidents`;
+        urlPath = urlPath.replace('{status_page_incident_id}', encodeURIComponent(String(requestParameters['status_page_incident_id'])));
+
+        return {
+            path: urlPath,
+            method: 'POST',
+            headers: headerParameters,
+            query: queryParameters,
+            body: StatusPagesLinkIncidentsToStatusPageIncidentPayloadV2ToJSON(requestParameters['body']),
+        };
+    }
+
+    /**
+     * Link incidents to a status page incident.  Each linked incident\'s channel gets a message saying the status page incident is linked. Linking an incident that\'s already linked does nothing.  Linking an incident that was merged into another incident links that other incident too.  This endpoint requires an API key with the \"Create status page incidents, status page maintenance windows, and publish status page updates\" scope.
+     * LinkIncidentsToStatusPageIncident Status Pages V2
+     */
+    async statusPagesV2LinkIncidentsToStatusPageIncidentRaw(requestParameters: StatusPagesV2LinkIncidentsToStatusPageIncidentRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<runtime.ApiResponse<StatusPagesLinkIncidentsToStatusPageIncidentResultV2>> {
+        const requestOptions = await this.statusPagesV2LinkIncidentsToStatusPageIncidentRequestOpts(requestParameters);
+        const response = await this.request(requestOptions, initOverrides);
+
+        return new runtime.JSONApiResponse(response, (jsonValue) => StatusPagesLinkIncidentsToStatusPageIncidentResultV2FromJSON(jsonValue));
+    }
+
+    /**
+     * Link incidents to a status page incident.  Each linked incident\'s channel gets a message saying the status page incident is linked. Linking an incident that\'s already linked does nothing.  Linking an incident that was merged into another incident links that other incident too.  This endpoint requires an API key with the \"Create status page incidents, status page maintenance windows, and publish status page updates\" scope.
+     * LinkIncidentsToStatusPageIncident Status Pages V2
+     */
+    async statusPagesV2LinkIncidentsToStatusPageIncident(requestParameters: StatusPagesV2LinkIncidentsToStatusPageIncidentRequest, initOverrides?: RequestInit | runtime.InitOverrideFunction): Promise<StatusPagesLinkIncidentsToStatusPageIncidentResultV2> {
+        const response = await this.statusPagesV2LinkIncidentsToStatusPageIncidentRaw(requestParameters, initOverrides);
+        return await response.value();
     }
 
     /**
